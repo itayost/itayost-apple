@@ -16,6 +16,18 @@ const FIELD_BY_SLUG: Record<string, string> = {
   'futurekids-shop': 'מסחר אונליין',
   'amit-eyebrows': 'טיפוח ויופי',
   'ta-crm': 'נדל״ן',
+  cellfix: 'סלולר ותיקונים',
+  'el-caballero': 'ספורט',
+  jacko: 'מסעדנות',
+  'paz-capital': 'פיננסים',
+  mta: 'פיננסים',
+  'itai-ziv': 'בריאות',
+  'yarin-manoah': 'חינוך והכשרה',
+  'kama-nigmar': 'מדיה',
+  'active-plus': 'בריאות',
+  'improve-movement': 'בריאות',
+  'mesob-tarbut': 'תרבות',
+  invoxa: 'פיננסים',
 }
 
 const DEFAULT_FIELD = 'עסקים קטנים'

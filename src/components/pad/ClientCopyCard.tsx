@@ -68,11 +68,8 @@ export function ClientCopyCard({
           No. {copyNumber(item)}
         </span>
       </div>
-      <div
-        className={`relative mt-4 overflow-hidden border border-pad-ink/15 bg-[#EEF1F6] ${
-          isLead ? 'aspect-[4/3]' : 'aspect-[16/10]'
-        }`}
-      >
+      {/* 16:10 matches the screenshots in public/images/portfolio, so a screen is never cropped at the sides */}
+      <div className="relative mt-4 aspect-[16/10] overflow-hidden border border-pad-ink/15 bg-[#EEF1F6]">
         <Image
           src={isLead ? (SCREEN_OVERRIDES[item.slug] ?? item.imageSizes.display ?? item.image) : (item.imageSizes.desktop ?? item.image)}
           alt={`${item.title}: ${item.subtitle}`}
