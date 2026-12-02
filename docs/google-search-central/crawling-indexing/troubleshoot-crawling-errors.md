@@ -1,8 +1,8 @@
 ---
 title: 'Troubleshoot Google Search crawling errors'
 source: https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors
-last_updated: 2026-11-16
-fetched: 2026-11-18
+last_updated: 2026-11-27
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -273,6 +273,49 @@ return a
 response (status) code for the page. These status codes indicate to search engines that the
 page doesn't exist and you don't want search engines to index the page.
 
+###### Decide whether to fix `404` errors in Search Console
+
+Seeing `404` errors in Search Console can be concerning, and it's common to wonder
+whether you need to fix every one of them. In most cases, `404` errors are a normal
+part of how the web works: returning a `404` or `410` status code for
+pages that no longer exist or never existed is expected and won't trigger a manual action or harm
+your site's overall indexing or ranking.
+
+After you confirm that the page wasn't removed by mistake or moved to a new URL, whether to act
+is a user experience and business decision (for example, if people are still visiting the old URL
+from external links). Keep the following in mind:
+
+- **Unknown URLs are normal:** You might see `404` errors in Search
+  Console for URLs that never existed on your site, such as mistyped links or URL-like strings
+  that Google's systems extracted. Generally, you can ignore these errors and leave the URLs
+  returning a `404` status code. However, if a commonly mistyped URL gets meaningful
+  traffic for an existing page on your site, see
+  [The page or content is now somewhere else](#pagemoved).
+- **Known `404` URLs don't drain crawl budget:**
+  Unlike `5xx` server errors and `429` status codes (which signal server
+  overload and reduce your
+  [crawl capacity limit](../crawling-docs/crawl-budget.md#crawl-capacity-limit)),
+  `404` and `410` status codes don't lower your site's crawl capacity, and
+  already-crawled `404` URLs in Search Console don't meaningfully consume
+  [crawl budget](../crawling-docs/crawl-budget.md).
+- **Update your sitemaps:** If a removed URL is still listed in a
+  [sitemap](sitemaps/overview.md), remove it from the
+  sitemap. Note that once Google has crawled a URL, our crawlers might continue checking it
+  occasionally even after it returns a `404` status code. Returning a `410`
+  status code generally leads to less frequent crawling (for indexing, Google treats
+  `404` and `410` status codes the same).
+- **Don't block `404` URLs with robots.txt:** Google needs to crawl a
+  removed URL to see the `404` or `410` status code and remove the page
+  from the index. Blocking `404` URLs in
+  [robots.txt](robots/intro.md) prevents Google from
+  seeing the status code.
+- **Don't redirect removed pages to your home page or serve placeholder content:**
+  Redirecting nonexistent URLs to an unrelated page (such as your home page) or creating fake
+  placeholder content instead of returning a `404` or `410` status code
+  can confuse users and search engines, and Google treats these as `soft 404` errors.
+  Only redirect when you have an equivalent replacement page (see
+  [The page or content is now somewhere else](#pagemoved)).
+
 If you have access to your server's configuration files, you can make these error pages useful
 to users by customizing them. A good custom `404` page helps people find the
 information they're looking for, and also provides other helpful content that encourages
@@ -281,19 +324,21 @@ people to explore your site further. Here are some tips for designing a useful c
 
 - Tell visitors clearly that the page they're looking for can't be found. Use language that is
   friendly and inviting.
-- Make sure your `404` page has the same look and feel (including navigation) as
-  the rest of your site.
-- Consider adding links to your most popular articles or posts, as well as a link to your
-  site's home page.
+- If possible, design your `404` page to have the same look and feel (including
+  navigation) as the rest of your site.
+- Consider adding a search box and links to your most popular articles or categories, as well
+  as a link to your site's home page.
 - Think about providing a way for users to report a broken link.
 
-Custom `404` pages are created solely for users. Since these pages are useless from
-a search engine's perspective, make sure the server returns a `404` HTTP status
-code to prevent having the pages indexed.
+Custom `404` pages are created solely for users. Because these
+pages are useless from a search engine's perspective, make sure the server
+returns a `404` HTTP status code to prevent these pages from being
+indexed.
 
 ##### The page or content is now somewhere else
 
-If your page has moved or has a clear replacement on your site, return a
+If your page has moved or has a clear replacement on your site (including when a commonly
+mistyped URL points to an existing page), return a
 [`301 (permanent redirect)`](301-redirects.md)
 to redirect the user. This won't interrupt their browsing experience and it's also a great
 way to tell search engines about the new location of the page. Use the

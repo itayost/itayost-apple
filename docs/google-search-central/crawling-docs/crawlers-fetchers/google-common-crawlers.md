@@ -1,14 +1,14 @@
 ---
-title: "List of Google's common crawlers"
+title: "List of Google's common crawlers and user agents"
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
-last_updated: 2026-10-30
-fetched: 2026-11-18
+last_updated: 2026-11-24
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
-# List of Google's common crawlers
+# List of Google's common crawlers and user agents
 
-Google's common crawlers are used to find information for building Google's search indexes,
+Google's common crawlers and user agents are used to find information for building Google's search indexes,
 perform other product specific crawls, and for analysis. They always obey
 [robots.txt rules](../robots-txt/robots-txt-spec.md)
 when crawling automatically. The general
@@ -20,7 +20,7 @@ The common crawlers generally crawl from the IP ranges published in the
 of their hostname matches `crawl-***-***-***-***.googlebot.com` or
 `geo-crawl-***-***-***-***.geo.googlebot.com`.
 
-The following list shows the common crawlers, their user agent strings as they appear in the HTTP
+The following list shows the common crawlers and user agents, their user agent strings as they appear in the HTTP
 requests, their user agent tokens for the `User-agent:` line in robots.txt, and the
 products that are affected by crawl preferences for the crawler. Some crawlers have more than one
 user agent token; you need to match only one crawler token for a rule to apply. The list is not
@@ -28,7 +28,7 @@ exhaustive, it only covers the requestors that are more likely to show up in log
 we've received questions about.
 
 **Caution**: The HTTP user agent string can be spoofed.
-[Learn how to verify if a visitor is a Google crawler](verify-google-requests.md).
+[Learn how to verify if a request is from Google](verify-google-requests.md).
 
 ## [Googlebot](../../crawling-indexing/googlebot.md)
 :   |  |  |  |  |  |  |
@@ -100,14 +100,14 @@ we've received questions about.
     | **robots.txt** | |  |  | | --- | --- | | User-agent token in robots.txt | `Google-CloudVertexBot`   ---  `Googlebot` | | Example robots.txt group | ``` user-agent: Google-CloudVertexBot allow: /archive/1Q84 disallow: /archive/ ``` | |
     | **Affected products** | Crawling preferences addressed to the `Google-CloudVertexBot` user agent affect crawls requested by the site owners' for building [Vertex AI Agents](https://cloud.google.com/generative-ai-app-builder/docs/prepare-data#website). It has no effect on Google Search or other products. |
 
-## Google-Extended
+## [Google-Extended](../google-extended.md)
 :   |  |  |
     | --- | --- |
     | **User-Agent in HTTP requests** | Google-Extended doesn't have a separate HTTP request user agent string. Crawling is done with existing Google user agent strings; the robots.txt user-agent token is used in a control capacity. |
     | **robots.txt** | |  |  | | --- | --- | | User-agent token in robots.txt | `Google-Extended` | | Example robots.txt group | ``` user-agent: Google-Extended allow: /archive/1Q84 disallow: /archive/ ``` | |
-    | **Affected products** | `Google-Extended` is a standalone product token that web publishers can use to manage whether content Google crawls from their sites may be used for training future generations of Gemini models that power [Gemini Apps](https://support.google.com/gemini/answer/13594961#gemini_apps&zippy=%2Cwhat-are-gemini-apps) and [Vertex AI API for Gemini](https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/inference) and for grounding (providing content from the Google Search index to the model at prompt time to improve factuality and relevancy) in [Gemini Apps](https://support.google.com/gemini/answer/13594961#gemini_apps&zippy=%2Cwhat-are-gemini-apps) and [Grounding with Google Search on Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/overview#ground-public).  Google-Extended does not impact a site's inclusion in Google Search nor is it used as a ranking signal in Google Search. |
+    | **Affected products** | Learn more [about Google-Extended](../google-extended.md) and its effect on crawled content. |
 
-    **Note**: Google intends to support the AIPREF
+    **Note**: Google intends to support the
     [shared machine-readable training preference signal](https://developers.google.com/search/blog/2026/10/ai-training-control)
     (with "`user-agent: __usage_ai-training`") in early 2027.
 

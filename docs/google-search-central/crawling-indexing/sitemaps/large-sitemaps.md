@@ -1,8 +1,8 @@
 ---
 title: 'Manage your sitemaps with a sitemap index file'
 source: https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps
-last_updated: 2025-12-10
-fetched: 2026-11-18
+last_updated: 2026-11-27
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -32,6 +32,10 @@ only contain sitemaps that are in the same or deeper directory, like
 `https://example.com/public/shared/...`.
 
 You can submit up to 500 sitemap index files for each site in your Search Console account.
+
+A sitemap index file can only list individual sitemaps; nested sitemap index
+files (a sitemap index file that references another sitemap index file) aren't
+supported.
 
 ## Example sitemap index
 

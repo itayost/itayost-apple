@@ -9,13 +9,17 @@ export default function robots(): MetadataRoute.Robots {
         // Keep /_next/ crawlable: it holds the JS and CSS crawlers need to render pages.
         disallow: ['/api/', '/admin/'],
       },
+      // A crawler obeys only its most specific group and ignores '*', so every
+      // named group repeats the private routes (robots.test.ts checks this).
       {
         userAgent: 'Googlebot',
         allow: '/',
+        disallow: ['/api/', '/admin/'],
       },
       {
         userAgent: 'Bingbot',
         allow: '/',
+        disallow: ['/api/', '/admin/'],
       },
       // AI search bots - explicitly allow for AI citation/visibility
       {

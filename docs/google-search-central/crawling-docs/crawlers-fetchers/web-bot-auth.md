@@ -2,7 +2,7 @@
 title: 'Authenticate requests with Web Bot Auth (experimental)'
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/web-bot-auth
 last_updated: 2026-10-13
-fetched: 2026-11-18
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 

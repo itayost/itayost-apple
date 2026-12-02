@@ -1,8 +1,8 @@
 ---
 title: "Maintaining your website's SEO"
 source: https://developers.google.com/search/docs/fundamentals/get-started
-last_updated: 2025-12-18
-fetched: 2026-11-18
+last_updated: 2026-11-27
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -167,7 +167,7 @@ them on Google in the best way:
 - **For children:** If your content is specifically for children,
   [tag your pages or site as child-directed](https://support.google.com/webmasters/answer/3221080)
   in order to comply with the Children's Online
-  Privacy Protection Act ([COPPA](https://business.ftc.gov/privacy-and-security/childrens-privacy)).
+  Privacy Protection Act ([COPPA](https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy)).
 - **Adult sites**: If your site (or specific pages) contain adult-only content, you
   might consider [tagging it as adult content](../specialty/explicit/guidelines.md),
   which will filter it in SafeSearch results.

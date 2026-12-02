@@ -2,7 +2,7 @@
 title: 'URL structure best practices for Google Search'
 source: https://developers.google.com/search/docs/crawling-indexing/url-structure
 last_updated: 2026-10-21
-fetched: 2026-11-18
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 

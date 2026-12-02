@@ -1,8 +1,8 @@
 ---
 title: 'List of Google user-triggered fetchers'
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers
-last_updated: 2026-08-19
-fetched: 2026-11-18
+last_updated: 2026-11-23
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -34,6 +34,12 @@ questions about.
 **Caution**: The user agent string can be spoofed.
 [Learn how to verify if a request is from Google](verify-google-requests.md).
 
+## [APIs-Google](apis-user-agent.md)
+:   |  |  |
+    | --- | --- |
+    | **User-Agent in HTTP requests** | ``` APIs-Google; (+https://developers.google.com/webmasters/APIs-Google.html) ``` |
+    | **Associated products** | `APIs-Google` delivers webhook push notifications configured by developers in Google Cloud and Google Workspace APIs, such as [Pub/Sub push subscriptions](https://cloud.google.com/pubsub/docs/push) and [Google Drive resource change notifications](https://developers.google.com/workspace/drive/api/guides/push). |
+
 ## Chrome Web Store
 :   |  |  |
     | --- | --- |
@@ -61,6 +67,30 @@ questions about.
     **Note**: Google is also experimenting with the [Web Bot Auth protocol](https://datatracker.ietf.org/doc/draft-meunier-web-bot-auth-architecture/),
     using the `https://agent.bot.goog` identity. Learn more about how to
     [authenticate requests with Web Bot Auth](web-bot-auth.md).
+
+## Google App Engine
+:   |  |  |
+    | --- | --- |
+    | **User-Agent in HTTP requests** | ``` AppEngine-Google; (+http://code.google.com/appengine; appid: APPID) ```   Appended to any custom `User-Agent` set by the app. |
+    | **Associated products** | Requests initiated by applications hosted on Google App Engine Standard Environment using the [URL Fetch service](https://cloud.google.com/appengine/docs/standard/services/urlfetch/outbound-requests), where `APPID` identifies the App Engine project. To report abusive requests from an App Engine app, use the [Report suspected abuse on Google Cloud](https://support.google.com/code/contact/cloud_platform_report) form and include the `appid` value (`https://APPID.appspot.com`, omitting any `s~` prefix), source IP address, and timestamp. |
+
+## Google Apps Script
+:   |  |  |
+    | --- | --- |
+    | **User-Agent in HTTP requests** | ``` Mozilla/5.0 (compatible; Google-Apps-Script; beanserver; +https://script.google.com; id: SCRIPT_ID) ``` |
+    | **Associated products** | Google Apps Script fetches external URLs and APIs on behalf of user-created scripts calling the [`UrlFetchApp`](https://developers.google.com/apps-script/reference/url-fetch) service across Google Workspace. To report abusive requests, use the [Report suspected abuse on Google Cloud](https://support.google.com/code/contact/cloud_platform_report) form and include the full `User-Agent` string (with `id: SCRIPT_ID`), source IP address, and timestamp. |
+
+## Google Cloud Tasks
+:   |  |  |
+    | --- | --- |
+    | **User-Agent in HTTP requests** | ``` Google-Cloud-Tasks ``` |
+    | **Associated products** | Google Cloud Tasks dispatches asynchronous HTTP requests and scheduled webhooks to target endpoints configured by developers in [Cloud Tasks HTTP target queues](https://cloud.google.com/tasks/docs/creating-http-target-tasks). |
+
+## Google Image Proxy
+:   |  |  |
+    | --- | --- |
+    | **User-Agent in HTTP requests** | ``` Mozilla/5.0 (Windows NT 5.1; rv:11.0) Gecko Firefox/11.0 (via ggpht.com GoogleImageProxy) ``` |
+    | **Associated products** | Google Image Proxy fetches external images embedded in emails and documents when a user opens them (for example, [images in emails on Gmail](https://support.google.com/a/answer/3299041) to protect users from image-based security and privacy risks). |
 
 ## Google Messages
 :   |  |  |
@@ -91,3 +121,15 @@ questions about.
     | --- | --- |
     | **User-Agent in HTTP requests** | ``` Mozilla/5.0 (compatible; Google-Site-Verification/1.0) ``` |
     | **Associated products** | Google Site Verifier fetches Search Console verification tokens. |
+
+## Google Web Preview
+:   |  |  |
+    | --- | --- |
+    | **User-Agent in HTTP requests** | ``` Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; Google Web Preview) Chrome/W.X.Y.Z Safari/537.36 ``` |
+    | **Associated products** | Google Web Preview fetches web pages on demand to generate link preview thumbnails when users attach or share URLs in Google products such as [Google Classroom](https://support.google.com/edu/classroom/answer/6020279). |
+
+## PageSpeed Insights
+:   |  |  |  |  |  |  |
+    | --- | --- | --- | --- | --- | --- |
+    | **User-Agent in HTTP requests** | |  |  | | --- | --- | | Mobile agent | ``` Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/W.X.Y.Z Mobile Safari/537.36 Chrome-Lighthouse ``` | | Desktop agent | ``` Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/W.X.Y.Z Safari/537.36 Chrome-Lighthouse ``` | |
+    | **Associated products** | The PageSpeed Insights user agent fetches web pages and their subresources when a user runs a performance and quality audit in [PageSpeed Insights](https://developers.google.com/speed/docs/insights/v5/about) ([pagespeed.web.dev](https://pagespeed.web.dev/)). |

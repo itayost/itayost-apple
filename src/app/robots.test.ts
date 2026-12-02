@@ -30,4 +30,19 @@ describe('robots', () => {
     // Assert
     expect(asList(defaultGroup?.disallow)).toEqual(expect.arrayContaining(['/api/', '/admin/']))
   })
+
+  test('every named crawler group blocks the private routes too', () => {
+    // A crawler follows only the most specific group that names it and ignores '*'
+    // (docs/google-search-central/crawling-docs/robots-txt/robots-txt-spec.md).
+    // Arrange
+    const all = rules()
+
+    // Act
+    const unblocked = all
+      .filter(rule => !asList(rule.disallow).includes('/api/') || !asList(rule.disallow).includes('/admin/'))
+      .map(rule => rule.userAgent)
+
+    // Assert
+    expect(unblocked).toEqual([])
+  })
 })

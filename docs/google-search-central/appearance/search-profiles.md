@@ -1,8 +1,8 @@
 ---
 title: 'Add a Search profile badge to your website'
 source: https://developers.google.com/search/docs/appearance/search-profiles
-last_updated: 2026-09-16
-fetched: 2026-11-18
+last_updated: 2026-12-01
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -17,10 +17,12 @@ can add a badge to your website to help your audience find your Search profile.
 
 A [Search profile](https://support.google.com/websearch/answer/16904498)
 brings together your content from across the web and social platforms into a
-single destination on Google. When readers follow your Search profile, it makes
+single destination on Google. When readers add your Search profile to their
+[favorites](favorites.md), it makes
 your content that's linked on your Search profile (such as your content on
 Instagram, TikTok, YouTube, X, Facebook, and your website) more likely to
-appear for your audience on [Google Discover](google-discover.md).
+appear for your audience on [Google Discover](google-discover.md)
+and across Google Search.
 
 ## Add a Search profile badge to your website
 
@@ -67,10 +69,10 @@ and best practices:
   For example, if you're using monochrome for all icons, use the monochrome
   "G" icon.
 - **Maintain badge clarity:** If you want to use both the Search
-  profile badge and [Preferred Sources badge](preferred-sources.md)
+  profile badge and [Favorites badge](favorites.md)
   together, use the higher emphasis Search profile button with the label for
-  clarity and distinction from the Preferred Sources badge. Don't use the
-  "Super G" icon for the Search profile paired with the Preferred Sources
+  clarity and distinction from the Favorites badge. Don't use the
+  "Super G" icon for the Search profile paired with the Favorites
   badge.
 
 ## Troubleshooting

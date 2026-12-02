@@ -1,16 +1,16 @@
 ---
-title: 'Search experiences in South Africa: badge and refinement chip'
+title: 'South African badge and refinement chip in Google Search'
 source: https://developers.google.com/search/docs/appearance/south-africa-features
-last_updated: 2026-09-08
-fetched: 2026-11-18
+last_updated: 2026-12-02
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
-# Search experiences in South Africa: badge and refinement chip
+# South African badge and refinement chip in Google Search
 
-This page describes features for South Africa in Google Search, including the South African badge
-and South African refinement chips, for travel, products, car hire, bus booking, and food
-delivery searches. These experiences aim to:
+A badge and refinement chip are available for businesses based in South Africa for query types
+such as travel, products, car hire, bus booking, and food delivery searches. These experiences
+aim to:
 
 - Improve the visibility of South African platforms on the search results page.
 - Make it easier for users to filter and explore South African results.
