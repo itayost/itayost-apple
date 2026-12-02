@@ -1,8 +1,8 @@
 ---
 title: 'Build and submit a sitemap'
 source: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
-last_updated: 2026-07-08
-fetched: 2026-11-18
+last_updated: 2026-11-27
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -24,6 +24,10 @@ sitemap formats:
 | [RSS, mRSS, and Atom 1.0](#rss) | RSS, mRSS, and Atom 1.0 sitemaps are similar in structure to XML sitemaps, however they are often the easiest to provide because CMSes automatically create them.   |  |  | | --- | --- | | **Pros:**  - Most CMSes automatically generate RSS and Atom feeds. - Can be used to provide Google information about your videos. | **Cons:**  - Besides   [HTML and other indexable textual content](../indexable-file-types.md),   it can only provide information about videos, not images or news. - Can be cumbersome to work with. | |
 | [Text sitemap](#text) | The simplest of sitemap formats, it can only list URLs to HTML and other indexable pages.   |  |  | | --- | --- | | **Pros:**   - Simple to do and maintain, especially on large sites. | **Cons:**   - Limited to HTML and other indexable textual content. | |
 
+While an HTML sitemap (a regular page that links to your important pages) can
+help visitors and search engines navigate your site, it isn't a sitemap format
+you can submit in Search Console.
+
 ## Sitemap best practices
 
 The best practices for sitemaps are defined by the
@@ -32,7 +36,10 @@ The most overlooked best practices are related to the size limits, sitemap locat
 URLs included in the sitemaps.
 
 **Sitemap size limits:**
-All formats limit a single sitemap to 50MB (uncompressed) or 50,000 URLs. If you have a larger
+All supported formats limit a single sitemap to 50MB (uncompressed) or 50,000
+URLs. You can optionally compress your sitemap files using gzip (for example,
+`sitemap.xml.gz`) to reduce bandwidth usage; the 50MB limit applies
+to the uncompressed file. If you have a larger
 file or more URLs, you must break your sitemap into multiple sitemaps. You can optionally
 create a [sitemap index](large-sitemaps.md)
 file and submit that single index file to Google. You can submit multiple sitemaps and sitemap

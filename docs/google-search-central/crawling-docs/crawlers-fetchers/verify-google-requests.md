@@ -1,8 +1,8 @@
 ---
 title: 'Verify requests from Google crawlers and fetchers'
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests
-last_updated: 2026-03-20
-fetched: 2026-11-18
+last_updated: 2026-11-23
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -81,7 +81,7 @@ to the lists of Google crawlers' and fetchers' IP ranges:
 - [User-triggered agents](https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json)
 
 For other Google IP addresses from where your site may be accessed (for example,
-[Apps Scripts](https://developers.google.com/apps-script)), match the accessing IP address
+[Dialogflow webhooks](https://cloud.google.com/dialogflow/cx/docs/concept/webhook)), match the accessing IP address
 against the general
 [list of Google IP addresses](https://www.gstatic.com/ipranges/goog.json).
 Note that the IP addresses in the JSON files are represented in

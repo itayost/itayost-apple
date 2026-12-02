@@ -1,8 +1,8 @@
 ---
 title: 'Learn about sitemaps'
 source: https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview
-last_updated: 2025-12-10
-fetched: 2026-11-18
+last_updated: 2026-11-27
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -35,9 +35,14 @@ Proper linking means that all pages that you deem important can be reached throu
 of navigation, be that your site's menu or links that you placed on pages. Even so, a sitemap
 can improve the crawling of larger or more complex sites, or more specialized files.
 
-A sitemap helps search engines discover URLs on your site, but it doesn't guarantee that all
-the items in your sitemap will be crawled and indexed. However, in most cases, your site will
-benefit from having a sitemap.
+A sitemap helps search engines discover URLs on your site, but it doesn't
+guarantee that all the items in your sitemap will be crawled and indexed.
+However, in most cases, your site will benefit from having a sitemap. Also,
+omitting or removing a URL from your sitemap doesn't prevent Google from
+crawling or indexing it if Google discovers the URL through links from other
+web pages. To keep a page out of Google Search,
+[block indexing with
+`noindex`](../block-indexing.md).
 
 **You might need a sitemap if:**
 

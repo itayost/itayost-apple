@@ -2,7 +2,7 @@
 title: 'Best practices for creating Web Stories'
 source: https://developers.google.com/search/docs/appearance/web-stories-creation-best-practices
 last_updated: 2026-06-09
-fetched: 2026-11-18
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 

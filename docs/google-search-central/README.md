@@ -1,10 +1,10 @@
 # Google Search Central docs (local mirror)
 
-Markdown copy of https://developers.google.com/search/docs (plus the https://developers.google.com/crawling/docs pages its navigation links to), fetched 2026-11-18 by `scripts/fetch-google-search-docs.py`. Re-run the script to refresh it.
+Markdown copy of https://developers.google.com/search/docs (plus the https://developers.google.com/crawling/docs pages its navigation links to), fetched 2026-12-02 by `scripts/fetch-google-search-docs.py`. Re-run the script to refresh it.
 
 Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise. Site policies: https://developers.google.com/site-policies
 
-186 pages. Each file starts with its source URL and Google's "last updated" date.
+193 pages. Each file starts with its source URL and Google's "last updated" date.
 
 ## Pages (navigation order)
 
@@ -17,6 +17,8 @@ Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licens
 - [Creating helpful, reliable, people-first content](fundamentals/creating-helpful-content.md)
 - [Optimizing your website for generative AI features on Google Search](fundamentals/ai-optimization-guide.md)
 - [Google Search's guidance on using generative AI content on your website](fundamentals/using-gen-ai-content.md)
+- [Control how your content is used for generative AI at Google](fundamentals/gen-ai-controls.md)
+- [Attribution and factuality in Search generative AI features](fundamentals/gen-ai-attribution-factuality.md)
 - [Maintaining your website's SEO](fundamentals/get-started.md)
 - [Get started with Search: a developer's guide](fundamentals/get-started-developers.md)
 - [Do you need an SEO?](fundamentals/do-i-need-seo.md)
@@ -66,10 +68,19 @@ Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licens
 - [How to move a site](crawling-indexing/site-move-with-url-changes.md)
 - [Minimize A/B testing impact in Google Search](crawling-indexing/website-testing.md)
 - [Temporarily pause or disable a website](crawling-indexing/pause-online-business.md)
+- [Google Search Central](ranking.md)
+- [Our principles for ranking results](ranking/principles-for-ranking-results.md)
+- [A guide to Google Search ranking systems](ranking/ranking-systems-guide.md)
+- [Google Search's core updates and your website](ranking/core-updates.md)
+- [Google Search spam updates and your site](ranking/spam-updates.md)
+- [Google Search's reviews system and your website](ranking/reviews-system.md)
+- [How to stay informed on Google Search ranking updates](ranking/stay-informed.md)
+- [Submit feedback about ranking changes in Google Search](ranking/submit-feedback.md)
 - [Overview of Search appearance topics](appearance.md)
 - [AI features and your website](appearance/ai-features.md)
 - [Influence your byline dates in Google Search](appearance/publication-dates.md)
 - [Define a favicon to show in search results](appearance/favicon-in-search.md)
+- [Help your readers find your site through favorites in Google Search](appearance/favorites.md)
 - [Featured snippets and your website](appearance/featured-snippets.md)
 - [Flexible Sampling general guidance](appearance/flexible-sampling.md)
 - [Discover and your website](appearance/google-discover.md)
@@ -79,18 +90,13 @@ Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licens
 - [Understanding page experience in Google Search results](appearance/page-experience.md)
 - [Understanding Core Web Vitals and Google search results](appearance/core-web-vitals.md)
 - [Avoid intrusive interstitials and dialogs](appearance/avoid-intrusive-interstitials.md)
-- [Help your readers find your site through preferred sources in Google Search](appearance/preferred-sources.md)
-- [A guide to Google Search ranking systems](appearance/ranking-systems-guide.md)
-- [Google Search's reviews system and your website](appearance/reviews-system.md)
-- [Google Search's core updates and your website](appearance/core-updates.md)
-- [Google Search spam updates and your site](appearance/spam-updates.md)
 - [Regional differences in Search experience](appearance/aggregator-features.md)
 - [Aggregator unit in Google Search](appearance/aggregator-unit.md)
 - [Supplier unit in Google Search](appearance/supplier-unit.md)
 - [Ecosystem carousel in Google Search](appearance/ecosystem-carousel.md)
 - [Job sites: aggregator carousel and refinement chip](appearance/job-sites.md)
 - [Places sites: aggregator carousel and refinement chip](appearance/places-sites.md)
-- [Search experiences in South Africa: badge and refinement chip](appearance/south-africa-features.md)
+- [South African badge and refinement chip in Google Search](appearance/south-africa-features.md)
 - [Structured data carousels (beta)](appearance/structured-data/carousels-beta.md)
 - [Add a Search profile badge to your website](appearance/search-profiles.md)
 - [Provide a site name to Google Search](appearance/site-names.md)
@@ -184,12 +190,13 @@ Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licens
 - [Allow Google-Agent traffic](crawling-docs/crawlers-fetchers/allow-google-agent.md)
 - [APIs-Google user agent](crawling-docs/crawlers-fetchers/apis-user-agent.md)
 - [Feedfetcher](crawling-docs/crawlers-fetchers/feedfetcher.md)
-- [List of Google's common crawlers](crawling-docs/crawlers-fetchers/google-common-crawlers.md)
+- [List of Google's common crawlers and user agents](crawling-docs/crawlers-fetchers/google-common-crawlers.md)
 - [List of Google's special-case crawlers](crawling-docs/crawlers-fetchers/google-special-case-crawlers.md)
 - [List of Google user-triggered fetchers](crawling-docs/crawlers-fetchers/google-user-triggered-fetchers.md)
 - [Google Read Aloud user agent](crawling-docs/crawlers-fetchers/read-aloud-user-agent.md)
 - [Authenticate requests with Web Bot Auth (experimental)](crawling-docs/crawlers-fetchers/web-bot-auth.md)
 - [Managing crawling of faceted navigation URLs](crawling-docs/faceted-navigation.md)
+- [Overview of the Google-Extended token](crawling-docs/google-extended.md)
 - [Myths and facts about crawling](crawling-docs/myths-about-crawling.md)
 - [How to write and submit a robots.txt file](crawling-docs/robots-txt/create-robots-txt.md)
 - [Update your robots.txt file](crawling-docs/robots-txt/submit-updated-robots-txt.md)

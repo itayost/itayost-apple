@@ -39,7 +39,7 @@ Every client site found in the three Vercel teams was checked. On 2026-11-25 a c
 | מזון ייעוץ מס | mta.co.il | New line | Live |
 | CELLFIX | cellfix.co.il | New line | Live |
 | איתי זיו | itai-ziv.co.il | New line | Live |
-| המבריקן | hamavrikan.co.il | New line merged in `hamavrikan-website`, but that is not the code that is live | **Not live**, see notes |
+| המבריקן | hamavrikan.co.il | New line merged in `hamavrikan-website`, but that is not the code that is live | **Dropped** (Itay, 2026-11-29), see notes |
 | El Caballero | elcaballero.co.il | New line | Live |
 | ירין מנוח | yarinmanoah.com | New line (home page; /privacy has no footer) | Live |
 | פעילים + | peilimplus.co.il | New line | Live |
@@ -114,3 +114,4 @@ Each link opens WhatsApp with the message filled in; pick the contact and send. 
 - 2026-11-18: kit rewritten (brand anchor, no `dofollow`, one credit per site); Fader, Lola Martin and FutureKids added. Nothing sent yet. Itay sends.
 - 2026-11-24: all portfolio sites checked. Fader, Lola Martin, FutureKids and Neshatamar already link to itayost.com, so no ask is needed. Messages ready for Garden of Eden (no credit), Tal and Shepes (wrong copyright line, no link). Itay sends.
 - 2026-11-25: credit line merged on 15 sites (Tal, Shepes and Garden of Eden approved by the clients; the rest on Itay's instruction) and confirmed live on 14. Hamavrikan's live site is served from other code, so the credit still has to be added there.
+- 2026-11-29: Itay dropped the Hamavrikan credit. Nothing more to do there.

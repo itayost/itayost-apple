@@ -1,8 +1,8 @@
 ---
 title: 'Book actions (Book) structured data'
 source: https://developers.google.com/search/docs/appearance/structured-data/book
-last_updated: 2025-12-10
-fetched: 2026-11-18
+last_updated: 2026-11-18
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -44,8 +44,7 @@ but first review the following sections:
 
 - [Guidelines](#guidelines)
 - [Create your feed](#create-your-feed)
-- [Test your feed with the Data
-  Feed validation tool](#test-your-feed-with-the-data-feed-validation-tool)
+- [Check your feed for common errors](#check-your-feed-for-common-errors)
 - [Host your feed file](#host-your-feed-file)
 - [Submit your feed file for review](#submit-your-feed-file-for-review)
 - [Update your feed as needed](#update-your-feed-as-needed)
@@ -213,13 +212,10 @@ Be especially aware of the following feed content requirements that you must adh
   - A unique URL: `url`
   - A unique deep link: `urlTemplate`
 
-## Test your feed with the Data Feed validation tool
+## Check your feed for common errors
 
-We recommend the following troubleshooting steps for resolving common errors and warnings
-on the [Data Feed validation tool](https://actions.google.com/tools/feed-validator/u/0/):
+Before you host your feed, check it for the following common errors:
 
-- Make sure that you have the correct option selected in the **Validate on** field.
-  Select **Books Action** for the `Book` entity.
 - Verify that the value of `@type` is spelled correctly.
 - Make sure that the value of `@context` is set properly. Set
   `"@context": "https://schema.org"` for both `ReadAction` and

@@ -1,8 +1,8 @@
 ---
 title: 'Aggregator unit in Google Search'
 source: https://developers.google.com/search/docs/appearance/aggregator-unit
-last_updated: 2026-11-09
-fetched: 2026-11-18
+last_updated: 2026-12-02
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -10,11 +10,11 @@ license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.
 
 People in
 [European Economic Area (EEA)](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:European_Economic_Area_(EEA))
-countries who are searching for things like "hotels near me" may notice that the experience has
-changed. These experiences include the aggregator units and
+countries and South Africa who are searching for things like "hotels near me" may notice that the
+experience has changed. These experiences include the aggregator units and
 [supplier units](supplier-unit.md). This page explains how the
-aggregator unit works and how businesses that serve users in EEA can express interest in the
-aggregator unit.
+aggregator unit works and how businesses that serve users in EEA and South Africa can express
+interest in the aggregator unit.
 
 ![Aggregator unit in Google Search](https://developers.google.com/static/search/docs/images/aggregator-unit.png)
 
@@ -45,7 +45,8 @@ another unit alongside the aggregator unit.
 The aggregator unit is available to users in the
 [EEA](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:European_Economic_Area_(EEA))
 for queries related to hotels, flights, long distance trains or buses, products, local
-businesses, and things to do.
+businesses, and things to do. The aggregator unit is available to users in South Africa for
+queries related to hotels and flights.
 
 ## Eligibility criteria
 
@@ -53,14 +54,15 @@ Businesses are eligible to appear in the aggregator unit when they are approved 
 Search Service (VSS), they provide the necessary data, and they meet the established quality
 standards to participate:
 
-- **Express interest**: If your business serves users in EEA, and you would like to express
+- **Express interest**: If your business serves users in EEA or South Africa, and you would like to express
   interest in participating in the aggregator units, you can start by filling out the applicable
   form:
   - For ground transportation, flight, hotel, local business, and things to do queries, fill
     out the
     [Google Search Aggregator Features form](https://support.google.com/websearch/contact/search_aggregator_features).
-  - For product queries, contact us through the
-    [comparison shopping services contact form](https://support.google.com/css-center/gethelp).
+  - For product queries, there is no additional action required, as product businesses follow
+    the existing
+    [CSS product page requirements](https://support.google.com/css-center/answer/7524491#Prominently_CSS).
 - **Have relevant content**: Given the aggregator unit will only appear in response to certain
   queries (for example, for hotels, flights, ground transportation, local businesses, and things
   to do),

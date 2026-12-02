@@ -1,8 +1,8 @@
 ---
 title: 'Spam policies for Google web search'
 source: https://developers.google.com/search/docs/essentials/spam-policies
-last_updated: 2026-08-28
-fetched: 2026-11-18
+last_updated: 2026-11-23
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -207,6 +207,33 @@ The following are common examples of malicious practices:
 - Back button hijacking is when a site interferes with user browser navigation by manipulating
   the browser history or other functionalities, preventing them from using their back button to
   immediately get back to the page they came from.
+
+### Back button hijacking FAQ
+
+#### Some back button hijacking was caused by third-party advertising platforms. Are you preventing sites from importing code hosted by advertising platforms?
+
+No, site owners can continue to work with advertising platforms and import code that they host.
+We only take action on pages that exhibit back button hijacking behavior.
+
+#### Can users report sites that engage in back button hijacking?
+
+Yes, users can report potential spammy behavior through the
+[spam submission report](https://search.google.com/search-console/report-spam).
+
+#### Does this policy apply to sites in Google Discover?
+
+Yes, [Discover](../appearance/google-discover.md) is a part of Google Search
+and our spam policies apply to Discover as well.
+
+#### Does the back button hijacking policy apply if a user arrives at a website from a non-Search channel (such as social media) and experiences back button hijacking when trying to return to the source?
+
+If back button hijacking happens when a user is browsing within a browser, then the policy
+applies.
+
+#### Does the back button hijacking policy apply when a website opens an external app, which then prevents the user from returning to the original destination?
+
+No, app navigation and "open in app" behaviors are outside the scope of the back button
+hijacking policy.
 
 ## Misleading functionality
 
