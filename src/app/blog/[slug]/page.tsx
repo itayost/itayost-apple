@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import BlogPostPage from './BlogPostPage'
 import { getPostBySlug, getAllPostSlugs, getRelatedPosts } from '@/lib/blog'
-import { SITE_TITLE_SUFFIX } from '@/config/seo'
+import { SITE_TITLE_SUFFIX, DEFAULT_OG_IMAGES } from '@/config/seo'
 import { getGuideBySlug } from '@/lib/guides'
 import { getClustersForPost } from '@/config/clusters'
 import { JsonLd } from '@/components/common/JsonLd'
@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       modifiedTime: post.lastUpdated || post.date,
       authors: [post.author],
       tags: post.tags,
-      images: post.image ? [{ url: post.image }] : undefined,
+      images: post.image ? [{ url: post.image }] : DEFAULT_OG_IMAGES,
     },
     alternates: {
       canonical: `https://www.itayost.com/blog/${slug}`,
@@ -170,10 +170,6 @@ export default async function Page({ params }: PageProps) {
         mainEntityOfPage: {
           '@type': 'WebPage',
           '@id': `https://www.itayost.com/blog/${slug}/#webpage`
-        },
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['h1', '.post-description', '.post-content h2'],
         },
         keywords: post.tags.join(', '),
         articleSection: post.category,

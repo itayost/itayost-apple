@@ -1,5 +1,5 @@
 import { Metadata } from 'next'
-import { seoConfig, type PageSlug } from '@/config/seo'
+import { seoConfig, type PageSlug, DEFAULT_OG_IMAGES } from '@/config/seo'
 import { JsonLd } from '@/components/common/JsonLd'
 import { getServiceBySlug } from '@/data/services'
 
@@ -18,6 +18,7 @@ export function generateServiceMetadata(slug: PageSlug): Metadata {
       description: pageConfig.description,
       url: pageConfig.canonical,
       type: 'website',
+      images: DEFAULT_OG_IMAGES,
     },
     alternates: {
       canonical: pageConfig.canonical,
