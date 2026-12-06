@@ -1,8 +1,8 @@
 ---
 title: "Google Search's guidance on using generative AI content on your website"
 source: https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
-last_updated: 2026-10-01
-fetched: 2026-11-18
+last_updated: 2026-12-01
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -20,7 +20,7 @@ on how to evaluate both scaled content abuse (section 4.6.5) and main content cr
 to no effort, little to no originality, and little to no added value (section 4.6.6). These
 guidelines are not a guide to ranking first in Google; they're used by our
 [search raters](https://support.google.com/websearch/answer/9281931)
-to help evaluate the performance of our [various search ranking systems](../appearance/ranking-systems-guide.md),
+to help evaluate the performance of our [various search ranking systems](../ranking/ranking-systems-guide.md),
 and their ratings don't directly influence ranking.
 
 ### Focus on accuracy, quality, and relevance

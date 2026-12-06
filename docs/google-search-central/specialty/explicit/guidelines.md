@@ -1,8 +1,8 @@
 ---
 title: 'Guidelines for sites with explicit content'
 source: https://developers.google.com/search/docs/specialty/explicit/guidelines
-last_updated: 2026-09-17
-fetched: 2026-11-18
+last_updated: 2026-12-01
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -67,7 +67,7 @@ a signal to improve our results. In particular, regarding sexually explicit cont
   [explicit personal imagery created or shared without consent](https://support.google.com/websearch/answer/6302812)
   or [explicit non-consensual fake content](https://support.google.com/websearch/answer/9116649).
 
-For more information on our ranking systems, check out our [removal-based demotion systems](../../appearance/ranking-systems-guide.md#removals)
+For more information on our ranking systems, check out our [removal-based demotion systems](../../ranking/ranking-systems-guide.md#removals)
 and [spam policies](../../essentials/spam-policies.md#other-behaviors-that-can-lead-to-demotion-or-removal).
 
 ## Best practices

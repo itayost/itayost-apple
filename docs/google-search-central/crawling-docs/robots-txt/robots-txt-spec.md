@@ -2,7 +2,7 @@
 title: 'How Google interprets the robots.txt specification'
 source: https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec
 last_updated: 2026-10-23
-fetched: 2026-11-18
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: 'Overview of Search appearance topics'
 source: https://developers.google.com/search/docs/appearance
-last_updated: 2026-09-16
-fetched: 2026-11-18
+last_updated: 2026-12-01
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -12,7 +12,7 @@ The topics in this section describe how you can influence how your website appea
 
 |  |  |
 | --- | --- |
-| - [AI features](appearance/ai-features.md) - [Business details](appearance/establish-business-details.md) - [Byline dates](appearance/publication-dates.md) - [Favicons](appearance/favicon-in-search.md) - [Featured snippets](appearance/featured-snippets.md) - [Flexible Sampling general guidance](appearance/flexible-sampling.md) - [Google Discover](appearance/google-discover.md) - [Images](appearance/google-images.md) - [Preferred sources](appearance/preferred-sources.md) | - [Regional differences in Search experience](appearance/aggregator-features.md) - [Search profiles](appearance/search-profiles.md) - [Site names](appearance/site-names.md) - [Sitelinks](appearance/sitelinks.md) - [Snippets](appearance/snippet.md) - [Title links](appearance/title-link.md) - [Top Places List](appearance/top-places-list.md) - [Translated results](appearance/translated-results.md) - [Videos](appearance/video.md) - [Visual Elements gallery](appearance/visual-elements-gallery.md) - [Web stories](appearance/enable-web-stories.md) |
+| - [AI features](appearance/ai-features.md) - [Business details](appearance/establish-business-details.md) - [Byline dates](appearance/publication-dates.md) - [Favicons](appearance/favicon-in-search.md) - [Favorites](appearance/favorites.md) - [Featured snippets](appearance/featured-snippets.md) - [Flexible Sampling general guidance](appearance/flexible-sampling.md) - [Google Discover](appearance/google-discover.md) - [Images](appearance/google-images.md) | - [Regional differences in Search experience](appearance/aggregator-features.md) - [Search profiles](appearance/search-profiles.md) - [Site names](appearance/site-names.md) - [Sitelinks](appearance/sitelinks.md) - [Snippets](appearance/snippet.md) - [Title links](appearance/title-link.md) - [Top Places List](appearance/top-places-list.md) - [Translated results](appearance/translated-results.md) - [Videos](appearance/video.md) - [Visual Elements gallery](appearance/visual-elements-gallery.md) - [Web stories](appearance/enable-web-stories.md) |
 
 ## Using structured data
 

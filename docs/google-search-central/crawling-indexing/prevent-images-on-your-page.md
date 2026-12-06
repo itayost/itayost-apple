@@ -2,7 +2,7 @@
 title: 'Remove images hosted on your site from search results'
 source: https://developers.google.com/search/docs/crawling-indexing/prevent-images-on-your-page
 last_updated: 2025-12-10
-fetched: 2026-11-18
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 

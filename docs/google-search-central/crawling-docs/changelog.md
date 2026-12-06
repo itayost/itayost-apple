@@ -1,8 +1,8 @@
 ---
 title: 'Changelog'
 source: https://developers.google.com/crawling/docs/changelog
-last_updated: 2026-11-17
-fetched: 2026-11-18
+last_updated: 2026-11-24
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -16,6 +16,42 @@ or add the feed URL directly:
 `https://developers.google.com/crawling/docs/changelog/crawling_docs_updates.rss`.
 
 ## November 2026
+
+November 24
+:   ### Added a page about the `Google-Extended` product token
+
+    **What**: Added a standalone page about the
+    [`Google-Extended` product token](google-extended.md).
+
+    **Why**: To better explain what Google-Extended is, what it covers, and how it works.
+
+November 23
+:   ### Documented additional existing crawlers and user-triggered fetchers
+
+    **What**: Updated the crawler and fetcher documentation:
+
+    - Added the following user agents to the
+      [special-case crawlers](crawlers-fetchers/google-special-case-crawlers.md)
+      documentation: `Google-analytics-postbacks`,
+      `Google-Calendar-Importer`, `GoogleDocs`, `Google-Edu`,
+      `pageburst`, and `PlayStore-Google`.
+    - Added the following user agents to the
+      [user-triggered fetchers](crawlers-fetchers/google-user-triggered-fetchers.md)
+      documentation: `AppEngine-Google`, `Google-Apps-Script`,
+      `Google-Cloud-Tasks`, `GoogleImageProxy`,
+      `Google Web Preview`, and `Chrome-Lighthouse`.
+    - Moved
+      [`APIs-Google`](crawlers-fetchers/apis-user-agent.md) from
+      special-case crawlers to the
+      [user-triggered fetchers](crawlers-fetchers/google-user-triggered-fetchers.md)
+      documentation, and corrected a typo in its documented user agent string (added the missing
+      semicolon after `APIs-Google`). If you hardcoded the old value in your code,
+      update the string to avoid potential bugs.
+
+    **Why**: These crawlers and fetchers are not new; we're documenting existing high-volume
+    clients that are more likely to show up in server logs and that we've received questions
+    about. Moving `APIs-Google` reflects that its webhook push requests come from
+    the user-triggered fetcher IP ranges and ignore `robots.txt` rules.
 
 November 17
 :   ### Added guidance on allowing `Google-Agent`

@@ -1,8 +1,8 @@
 ---
 title: 'Discover and your website'
 source: https://developers.google.com/search/docs/appearance/google-discover
-last_updated: 2026-03-09
-fetched: 2026-11-18
+last_updated: 2026-12-01
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -32,7 +32,7 @@ manual actions may appear in your Search Console under Security and Manual actio
 more about the [types of violations and how to fix them](https://support.google.com/webmasters/answer/9044175#news_discover&zippy=%2Cnews-and-discover-policy-violations).
 
 As part of Google Search, Discover makes use of many of the same signals and
-[systems](ranking-systems-guide.md) used by Search to determine
+[systems](../ranking/ranking-systems-guide.md) used by Search to determine
 what is helpful, people-first content. Given this, those looking for success with Discover
 should review our advice on [creating helpful, reliable, people-first content](../fundamentals/creating-helpful-content.md).
 
@@ -98,7 +98,7 @@ may fluctuate:
   designed to better provide people with links to helpful content. Because Discover is an
   extension of Search, updates can sometimes produce traffic changes. If you notice changes to
   your website's performance after an update, it may be useful to review our documentation on
-  [Google Search's core updates and your website](core-updates.md).
+  [Google Search's core updates and your website](../ranking/core-updates.md).
   However, it may be that there's nothing you need to do after an update. Our
   ongoing work to improve Discover's user experience means sites may see changes in their
   traffic that are unrelated to the quality or publishing frequency of their content.

@@ -2,7 +2,7 @@
 title: 'Do you need an SEO?'
 source: https://developers.google.com/search/docs/fundamentals/do-i-need-seo
 last_updated: 2026-06-05
-fetched: 2026-11-18
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 

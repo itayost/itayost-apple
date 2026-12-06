@@ -1,8 +1,8 @@
 ---
 title: 'Google Safe Browsing Repeat Offenders Policy'
 source: https://developers.google.com/search/docs/monitor-debug/security/safe-browsing-repeat-offenders
-last_updated: 2025-12-10
-fetched: 2026-11-18
+last_updated: 2026-11-19
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -20,4 +20,6 @@ When a site is established as a Repeat Offender, the website owner will be notif
 to their registered Search Console email address. Once Safe Browsing has designated a site as
 a Repeat Offender, the website owner will be unable to request additional reviews via Search
 Console. Repeat Offender status persists for 30 days, after which the website owner will be able
-to request a review.
+to request a review. If the website owner believes their site was originally classified in
+error, they can
+[report it](https://safebrowsing.google.com/safebrowsing/report_error/).

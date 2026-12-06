@@ -1,8 +1,8 @@
 ---
 title: 'Optimizing your website for generative AI features on Google Search'
 source: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
-last_updated: 2026-07-10
-fetched: 2026-11-18
+last_updated: 2026-12-01
+fetched: 2026-12-02
 license: 'Content (c) Google, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code samples under Apache 2.0. Converted to Markdown, unmodified otherwise.'
 ---
 
@@ -208,14 +208,40 @@ things you can ignore for Google Search:
 
 ## Measure visibility in generative AI features with Search Console
 
-To measure how your content is performing in generative AI features on Google Search and
-Discover, use the [Generative AI performance report](https://support.google.com/webmasters/answer/16984139)
-in Search Console. This can help you get an idea of how people are discovering your content through
-generative AI features on Google Search.
+As you work to optimize your site, you can use
+[Search Console](https://support.google.com/webmasters/answer/16984139)
+to see how people are finding your content through AI experiences like AI Overviews and AI Mode.
+This data can help you identify what's working, spot opportunities, and decide where to spend your
+time when optimizing your site for Search generative AI features:
 
-Be wary of third-party tools that promise ranking success or claim to use "internal" Google
-metrics. No third-party tool has access to our internal ranking or AI systems. Use these tools
-if they help your workflow, but be sure to [evaluate their advice against our official guidance](third-party-seo.md).
+- **Look for pages with a high CTR and analyze them:** If a page gets a relatively high
+  click-through rate (CTR), look to understand its content and context, to see if there are
+  lessons to learn that might help you improve other pages. For example, consider how the page
+  addresses related questions people might have about the topic. You may also want to compare the
+  CTR to other metrics to find patterns across your site, similar to what was used to
+  [analyze your Search performance data with a bubble chart](../monitor-debug/bubble-chart-analysis.md#analyzing-the-data).
+- **Check which pages receive traffic consistently**: Use Compare mode to compare a recent
+  period to a previous one, and check the Pages table to see which pages keep earning impressions
+  and clicks consistently and which ones spike and then fade (for example, news or seasonal
+  content). To check whether a change follows a wider trend or seasonal pattern, see
+  [our guide to analyzing your Search traffic patterns](../monitor-debug/debugging-search-traffic-drops.md#analyze-your-search-traffic-drop-pattern).
+- **See what's trending up:** In the
+  [Insights report](https://support.google.com/webmasters/answer/16308503),
+  query groups show you what people searched for that led to your site appearing in AI Overviews
+  and AI Mode. You can use trending up groups to get ideas on what to create next, as this may be
+  representative of your audience's growing interests.
+- **Check your impression share for topics that matter to your business**: Impression share
+  shows how often generative AI responses for a query group included a link to your site. If your
+  share is low for a topic that's core to your business, check to see what could be improved (for
+  example, reviewing your content to make sure it's up to date, or creating new content that
+  addresses your users' needs).
+- **Verify your social and video channels**: If you publish content on platforms like
+  YouTube, Instagram, TikTok, or X, you can also see how that content performs in generative AI
+  features by adding
+  [platform properties](https://support.google.com/webmasters/answer/17148418).
+  If your web and platform properties belong to the same brand, select the property group to see
+  your combined clicks and impressions in one place. For more tips, see the
+  [social and video platform content performance guide](../monitor-debug/analyze-social-video-content.md).
 
 ## Explore agentic experiences
 
@@ -240,16 +266,15 @@ accomplish everything in this guide in order to succeed on Google Search. To rec
 key takeaways from this guide:
 
 - **Apply SEO best practices to generative AI search:** Continue prioritizing
-  foundational SEO best practices, such as [building a clear technical structure](#build-technical-structure)
+  foundational SEO best practices over "AEO/GEO hacks", such as [building a clear technical structure](#build-technical-structure)
   and [creating unique, valuable content](#create-valuable-content); these are
   the foundation for visibility in generative AI search experiences (and Google Search overall).
 - **Create non-commodity content that's [helpful, reliable, and people-first](creating-helpful-content.md):**
   Focus on developing unique, expert-led content that provides value beyond common knowledge.
-- **Prioritize effective SEO strategies over "AEO/GEO hacks":** For Google Search,
-  you can ignore tactics like "chunking" content, creating unnecessary AI text files (like llms.txt),
-  or pursuing inauthentic mentions.
 - **Monitor visibility in Search Console:** Use the [Generative AI performance report](https://support.google.com/webmasters/answer/16984139)
-  to see how your content is performing in generative AI features on Google Search.
+  and [Insights report](https://support.google.com/webmasters/answer/16308503)
+  to see how your content is performing in generative AI features on Google Search, including
+  which topics bring people to your site.
 - **Explore agentic experiences**: Stay informed about emerging technologies that
   allow AI agents to interact with your site, such as browser agents and new protocols.
 
