@@ -7,6 +7,17 @@ export const SERP_TITLE_MAX = 60
 export const META_DESCRIPTION_MIN = 70
 export const META_DESCRIPTION_MAX = 160
 
+// Share image for pages without their own. A page that sets `openGraph` replaces
+// the layout's whole object, image included, so every such page passes this.
+export const DEFAULT_OG_IMAGES = [
+  {
+    url: '/og-image.jpg',
+    width: 1200,
+    height: 630,
+    alt: 'ITAYOST - מערכות, אוטומציות ואתרים לעסקים',
+  },
+]
+
 // SEO configuration for all pages
 export const seoConfig = {
   // Default SEO

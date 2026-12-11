@@ -172,7 +172,7 @@ React פחות מתאים אם:
 
 ### מאמרים קשורים:
 - [כמה עולה לבנות אתר בישראל? המדריך המלא](/blog/website-pricing-guide-2025)
-- [React vs WordPress: השוואה מעמיקה](/blog/react-vs-wordpress-2024)
+- [Next.js או WordPress: השוואה מעמיקה](/blog/nextjs-vs-wordpress-2025)
 - [8 טעויות נפוצות בבניית אתרים](/blog/common-website-mistakes-2025)
 
 ---

@@ -5,7 +5,7 @@ import { getGuideBySlug, getAllGuideSlugs } from '@/lib/guides'
 import { getClusterByPillarSlug } from '@/config/clusters'
 import { getPostBySlug } from '@/lib/blog'
 import { JsonLd } from '@/components/common/JsonLd'
-import { seoConfig, SITE_TITLE_SUFFIX } from '@/config/seo'
+import { seoConfig, SITE_TITLE_SUFFIX, DEFAULT_OG_IMAGES } from '@/config/seo'
 import type { ClusterMember } from '@/components/guides/ClusterMemberList'
 import { toSchemaDate } from '@/lib/dates'
 
@@ -49,6 +49,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       type: 'article',
       publishedTime: guide.date,
       modifiedTime: guide.lastUpdated || guide.date,
+      images: DEFAULT_OG_IMAGES,
     },
     alternates: {
       canonical: `https://www.itayost.com/guides/${slug}`,
@@ -123,10 +124,6 @@ export default async function Page({ params }: PageProps) {
         mainEntityOfPage: {
           '@type': 'WebPage',
           '@id': `https://www.itayost.com/guides/${slug}/#webpage`,
-        },
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['h1', '.post-description', 'h2'],
         },
         inLanguage: 'he-IL',
       },

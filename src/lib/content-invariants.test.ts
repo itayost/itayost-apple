@@ -31,7 +31,6 @@ const LEGACY_LONG_TITLES = [
   'mobile-first-design-importance-2025',
   'nextjs-vs-wordpress-2025',
   'react-native-vs-native-2025',
-  'react-vs-wordpress-2024',
   'seo-basics-small-business-israel',
   'website-speed-optimization-guide',
 ]

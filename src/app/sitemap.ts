@@ -4,104 +4,78 @@ import { getAllGuides } from '@/lib/guides'
 import { portfolioData } from '@/data/portfolio'
 import { getAllServices } from '@/data/services'
 
+// lastmod only where the page carries a real date of its last significant change
+// (posts, guides, services). Google uses lastmod only when it is consistently
+// accurate, so pages without such a date omit it instead of claiming the build
+// time (docs/google-search-central/crawling-indexing/sitemaps/build-sitemap.md).
+// Only HTML pages are listed: rss.xml and the llms files are not search results.
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.itayost.com'
-  const currentDate = new Date()
   const services = getAllServices()
 
   // Main static pages
   const pages: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 1.0,
     },
     {
       url: `${baseUrl}/services`,
-      lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     // Service landing pages (with real lastUpdated dates)
     ...services.map(service => ({
       url: `${baseUrl}/services/${service.slug}`,
-      lastModified: service.lastUpdated ? new Date(service.lastUpdated) : currentDate,
+      ...(service.lastUpdated ? { lastModified: new Date(service.lastUpdated) } : {}),
       changeFrequency: 'monthly' as const,
       priority: 0.85,
     })),
     {
       url: `${baseUrl}/portfolio`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/about`,
-      lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/contact`,
-      lastModified: currentDate,
       changeFrequency: 'yearly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/blog`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/guides`,
-      lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.7,
     },
     {
       url: `${baseUrl}/faq`,
-      lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.6,
     },
     {
       url: `${baseUrl}/clients`,
-      lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.6,
     },
     {
       url: `${baseUrl}/terms`,
-      lastModified: currentDate,
       changeFrequency: 'yearly',
       priority: 0.3,
     },
     {
       url: `${baseUrl}/privacy-policy`,
-      lastModified: currentDate,
       changeFrequency: 'yearly',
       priority: 0.3,
-    },
-    // Machine-readable surfaces — listed so crawlers see them via sitemap too.
-    {
-      url: `${baseUrl}/rss.xml`,
-      lastModified: currentDate,
-      changeFrequency: 'weekly',
-      priority: 0.1,
-    },
-    {
-      url: `${baseUrl}/llms.txt`,
-      lastModified: currentDate,
-      changeFrequency: 'weekly',
-      priority: 0.1,
-    },
-    {
-      url: `${baseUrl}/llms-full.txt`,
-      lastModified: currentDate,
-      changeFrequency: 'weekly',
-      priority: 0.1,
     },
   ]
 
@@ -129,7 +103,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Add portfolio project pages
   const portfolioPages: MetadataRoute.Sitemap = portfolioData.map(project => ({
     url: `${baseUrl}/portfolio/${project.slug}`,
-    lastModified: currentDate,
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }))
