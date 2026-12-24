@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { useEffect, useId, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { OPEN_CONSENT_EVENT, decide } from '@/lib/consent'
 import { forgetAnalytics, saveConsent, useConsent } from '@/lib/use-consent'
 
@@ -15,6 +15,8 @@ export function ConsentBanner() {
   // useConsent reads storage only after hydration, so the banner never flashes on the server render.
   const [mounted, setMounted] = useState(false)
   const titleId = useId()
+  const bannerRef = useRef<HTMLElement>(null)
+  const visible = mounted && (!consent || reopened)
 
   useEffect(() => {
     setMounted(true)
@@ -31,7 +33,20 @@ export function ConsentBanner() {
     if (consent && !consent.analytics) forgetAnalytics()
   }, [consent])
 
-  if (!mounted || (consent && !reopened)) return null
+  // Lifts the accessibility button above the banner so it never covers the text (AccessibilityWidget).
+  useEffect(() => {
+    const banner = bannerRef.current
+    if (!visible || !banner) return
+    const root = document.documentElement
+    const observer = new ResizeObserver(() => root.style.setProperty('--anid-lift', `${banner.offsetHeight}px`))
+    observer.observe(banner)
+    return () => {
+      observer.disconnect()
+      root.style.removeProperty('--anid-lift')
+    }
+  }, [visible])
+
+  if (!visible) return null
 
   const choose = (analytics: boolean, marketing: boolean) => {
     saveConsent(decide({ analytics, marketing }, new Date()))
@@ -41,6 +56,7 @@ export function ConsentBanner() {
 
   return (
     <section
+      ref={bannerRef}
       role="region"
       aria-labelledby={titleId}
       className="fixed inset-x-0 bottom-0 z-[60] border-t-4 border-pad-carbon bg-pad-sheet text-pad-ink shadow-[0_-10px_30px_-12px_rgba(10,20,80,0.35)]"

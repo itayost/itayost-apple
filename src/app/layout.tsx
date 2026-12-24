@@ -9,6 +9,7 @@ import { MobileWhatsAppBar } from '@/components/common/MobileWhatsAppBar'
 import { WebVitals } from '@/components/common/WebVitals'
 import { MarketingBeacon } from '@/components/common/MarketingBeacon'
 import { GoogleAnalytics } from '@/components/common/GoogleAnalytics'
+import { AccessibilityWidget } from '@/components/common/AccessibilityWidget'
 import { ConsentBanner } from '@/components/common/ConsentBanner'
 import { SkipNavigation } from '@/components/common/SkipNavigation'
 import { MicrosoftClarity } from '@/components/common/MicrosoftClarity'
@@ -165,6 +166,7 @@ export default function RootLayout({
           <WhatsAppButton />
           <MobileWhatsAppBar />
           <ConsentBanner />
+          <AccessibilityWidget />
         </MotionProvider>
       </body>
     </html>

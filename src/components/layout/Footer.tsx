@@ -42,7 +42,8 @@ const footerLinks = {
       { label: 'בלוג', href: '/blog' },
       { label: 'מדריכים', href: '/guides' },
       { label: 'שאלות נפוצות', href: '/faq' },
-      { label: 'תנאי שימוש', href: '/terms' }
+      { label: 'תנאי שימוש', href: '/terms' },
+      { label: 'הצהרת נגישות', href: '/accessibility' }
     ]
   }
 }
@@ -189,7 +190,7 @@ export function Footer() {
               <span className="text-lg font-bold">תודה! נרשמת בהצלחה לניוזלטר</span>
             </div>
           ) : (
-            <form onSubmit={handleNewsletterSubmit} className="flex flex-col gap-3" noValidate>
+            <form onSubmit={handleNewsletterSubmit} className="flex min-w-0 flex-col gap-3" noValidate>
               <div className="flex flex-col gap-0 sm:flex-row">
                 <label htmlFor="newsletter-email" className="sr-only">כתובת אימייל לניוזלטר</label>
                 <input
@@ -205,7 +206,7 @@ export function Footer() {
                   autoComplete="email"
                   aria-invalid={status === 'error'}
                   aria-describedby={status === 'error' ? 'newsletter-error' : undefined}
-                  className={`pad-paper flex-1 border-2 px-4 py-3 text-lg text-pad-ink caret-pad-carbon placeholder:text-pad-ink-soft focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-pad-yellow disabled:opacity-60 ${
+                  className={`pad-paper w-full min-w-0 flex-1 border-2 px-4 py-3 text-lg text-pad-ink caret-pad-carbon placeholder:text-pad-ink-soft focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-pad-yellow disabled:opacity-60 ${
                     status === 'error' ? 'border-pad-red' : 'border-transparent'
                   }`}
                 />

@@ -147,6 +147,12 @@ export const seoConfig = {
       keywords: ['תנאי שימוש', 'מדיניות פרטיות', 'זכויות יוצרים', 'הגנת פרטיות'],
       canonical: 'https://www.itayost.com/terms',
     },
+    accessibility: {
+      title: 'הצהרת נגישות',
+      description: 'הצהרת הנגישות של ITAYOST: ההתאמות שקיימות באתר, מה אפשר לשנות בתפריט הנגישות, מה עוד לא מושלם, ואיך לפנות אם נתקלתם בקושי בגלישה.',
+      keywords: ['הצהרת נגישות', 'נגישות אתר', 'תפריט נגישות', 'ת"י 5568'],
+      canonical: 'https://www.itayost.com/accessibility',
+    },
     'privacy-policy': {
       title: 'מדיניות פרטיות | הגנה על המידע האישי שלכם',
       description: 'מדיניות הפרטיות של ITAYOST - כיצד אנו אוספים, משתמשים ומגנים על המידע האישי שלכם. הגנת הפרטיות שלכם בראש סדר העדיפויות שלנו.',
@@ -494,6 +500,7 @@ export const seoConfig = {
           faq: 'שאלות נפוצות',
           terms: 'תנאי שימוש',
           'privacy-policy': 'מדיניות פרטיות',
+          accessibility: 'הצהרת נגישות',
           clients: 'לקוחות',
         }[path] || path
 
