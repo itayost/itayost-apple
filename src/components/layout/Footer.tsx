@@ -25,7 +25,10 @@ const serviceLinks = getServiceLinks()
 const footerLinks = {
   services: {
     title: 'שירותים',
-    links: serviceLinks
+    links: serviceLinks,
+    // The longest list: the full row in two columns on a phone, a wider column on desktop.
+    columnClass: 'col-span-2 md:col-span-1 lg:col-span-3',
+    listClass: 'grid grid-cols-2 gap-x-10 md:block'
   },
   company: {
     title: 'החברה',
@@ -34,7 +37,9 @@ const footerLinks = {
       { label: 'תיק עבודות', href: '/portfolio' },
       { label: 'לקוחות', href: '/clients' },
       { label: 'צור קשר', href: '/contact' }
-    ]
+    ],
+    columnClass: 'lg:col-span-2',
+    listClass: ''
   },
   resources: {
     title: 'משאבים',
@@ -44,7 +49,9 @@ const footerLinks = {
       { label: 'שאלות נפוצות', href: '/faq' },
       { label: 'תנאי שימוש', href: '/terms' },
       { label: 'הצהרת נגישות', href: '/accessibility' }
-    ]
+    ],
+    columnClass: 'lg:col-span-2',
+    listClass: ''
   }
 }
 
@@ -121,11 +128,13 @@ export function Footer() {
       {/* The pad's back board: a carbon strip where the sheets were bound */}
       <div aria-hidden="true" className="h-3 bg-pad-carbon" />
 
-      <div className="mx-auto max-w-7xl px-5 pb-12 pt-16 sm:px-8 lg:pt-20">
+      {/* The deeper bottom keeps the last row above the floating WhatsApp and accessibility
+          buttons, until the side margins are wide enough to hold them (1440px). */}
+      <div className="mx-auto max-w-7xl px-5 pb-12 pt-14 sm:px-8 sm:pb-24 lg:pt-20 min-[1440px]:pb-12">
         <div className="grid grid-cols-2 gap-10 md:grid-cols-3 lg:grid-cols-12 lg:gap-8">
-          <div className="col-span-2 md:col-span-3 lg:col-span-6">
+          <div className="col-span-2 md:col-span-3 lg:col-span-5">
             <Link href="/" className="inline-flex items-center gap-4">
-              <Image src="/logo.png" alt="לוגו ITAYOST" width={80} height={80} className="h-14 w-14 lg:h-16 lg:w-16" />
+              <Image src="/logo.png" alt="לוגו ITAYOST" width={80} height={80} className="h-14 w-14 brightness-0 invert lg:h-16 lg:w-16" />
               <span className="font-pad-display text-6xl font-bold leading-none text-white">ITAYOST</span>
             </Link>
 
@@ -157,11 +166,11 @@ export function Footer() {
           </div>
 
           {Object.entries(footerLinks).map(([key, section]) => (
-            <div key={key} className="lg:col-span-2">
+            <div key={key} className={section.columnClass}>
               <h3 className="border-b border-pad-board-line pb-2 font-pad-display text-3xl font-bold text-pad-yellow">
                 {section.title}
               </h3>
-              <ul className="mt-3">
+              <ul className={`mt-3 ${section.listClass}`}>
                 {section.links.map((link) => (
                   <li key={link.href}>
                     <Link
@@ -178,10 +187,10 @@ export function Footer() {
         </div>
 
         {/* Newsletter slip */}
-        <div className="mt-16 grid items-center gap-8 border-t border-pad-board-line pt-12 lg:grid-cols-2">
+        <div className="mt-12 grid items-center gap-6 border-t border-pad-board-line pt-10 lg:mt-16 lg:gap-8 lg:pt-12 lg:grid-cols-2">
           <div>
             <h3 className="font-pad-display text-4xl font-bold text-white">הישאר מעודכן</h3>
-            <p className="mt-1 text-lg text-pad-board-text">קבל עדכונים על פרויקטים חדשים וטיפים לפיתוח</p>
+            <p className="mb-0 mt-1 text-lg text-pad-board-text">קבל עדכונים על פרויקטים חדשים וטיפים לפיתוח</p>
           </div>
 
           {status === 'success' ? (
@@ -236,8 +245,8 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-6 border-t border-pad-board-line pt-8 md:flex-row md:items-center">
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-            <p className="text-base text-pad-board-text">© {new Date().getFullYear()} ITAYOST. כל הזכויות שמורות.</p>
+          <div className="flex flex-col items-start gap-x-6 gap-y-1 sm:flex-row sm:items-center">
+            <p className="mb-0 text-base text-pad-board-text">© {new Date().getFullYear()} ITAYOST. כל הזכויות שמורות.</p>
             {/* Opens the cookie choice again (src/components/common/ConsentBanner.tsx). */}
             <button
               type="button"
@@ -255,7 +264,7 @@ export function Footer() {
                 href={social.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-11 w-11 items-center justify-center border border-pad-board-line text-pad-board-text transition-colors hover:border-pad-yellow hover:text-pad-yellow"
+                className="flex h-12 w-12 items-center justify-center border border-pad-board-line text-pad-board-text transition-colors hover:border-pad-yellow hover:text-pad-yellow"
                 aria-label={social.label}
                 onClick={() => trackOutboundClick(social.href, social.label, 'footer')}
               >
@@ -265,7 +274,7 @@ export function Footer() {
             <button
               type="button"
               onClick={scrollToTop}
-              className="ms-3 flex h-11 w-11 items-center justify-center bg-pad-yellow text-pad-ink transition-colors hover:bg-white"
+              className="ms-3 flex h-12 w-12 items-center justify-center bg-pad-yellow text-pad-ink transition-colors hover:bg-white"
               aria-label="גלול למעלה"
             >
               <ArrowUp aria-hidden="true" size={20} />

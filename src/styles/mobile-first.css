@@ -12,7 +12,6 @@
 
   /* Touch-friendly sizes */
   --touch-target-min: 48px;
-  --bottom-nav-height: 64px;
   --top-header-height: 56px;
 
   /* Mobile typography scale */
@@ -49,8 +48,8 @@ html {
 }
 
 body {
-  /* Account for bottom navigation on mobile */
-  padding-bottom: calc(var(--bottom-nav-height) + var(--safe-area-inset-bottom));
+  /* No bottom padding: the mobile WhatsApp bar hides near the page end, so a
+     reserve here only shows as an empty strip under the footer. */
   overscroll-behavior-y: contain; /* Prevent pull-to-refresh conflicts */
 }
 
@@ -174,11 +173,6 @@ img {
 
   h2 {
     font-size: var(--text-2xl);
-  }
-
-  body {
-    /* Remove bottom padding on tablets/desktop */
-    padding-bottom: 0;
   }
 }
 
