@@ -1,6 +1,6 @@
 import { Metadata } from 'next'
 import BlogListingClient from './BlogListingClient'
-import { seoConfig } from '@/config/seo'
+import { seoConfig, DEFAULT_OG_IMAGES } from '@/config/seo'
 import { JsonLd } from '@/components/common/JsonLd'
 import { getAllPosts } from '@/lib/blog'
 import { toSchemaDate } from '@/lib/dates'
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     description: seoConfig.pages.blog.description,
     url: seoConfig.pages.blog.canonical,
     type: 'website',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: seoConfig.pages.blog.canonical,

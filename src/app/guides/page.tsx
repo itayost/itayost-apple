@@ -1,6 +1,6 @@
 import { Metadata } from 'next'
 import GuidesPage, { GuideCard } from './GuidesPage'
-import { seoConfig } from '@/config/seo'
+import { seoConfig, DEFAULT_OG_IMAGES } from '@/config/seo'
 import { JsonLd } from '@/components/common/JsonLd'
 import { clusters } from '@/config/clusters'
 import { getGuideBySlug } from '@/lib/guides'
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     description: seoConfig.pages.guides.description,
     url: seoConfig.pages.guides.canonical,
     type: 'website',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: seoConfig.pages.guides.canonical,

@@ -153,6 +153,13 @@ const nextConfig = {
         destination: '/blog/seo-basics-small-business-israel',
         permanent: true,
       },
+      // Merged 2026-12-06: same comparison, the 2025 post superseded it
+      // (seo-strategy/reviews/2026-12-06-site-review.md, step 9).
+      {
+        source: '/blog/react-vs-wordpress-2024',
+        destination: '/blog/nextjs-vs-wordpress-2025',
+        permanent: true,
+      },
       {
         source: encodeURI('/blog/בניית-חנות-אונליין-בישראל-מדריך-שלם'),
         destination: '/blog/building-online-store-israel-complete-guide',

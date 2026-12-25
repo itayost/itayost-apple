@@ -1,7 +1,7 @@
 
 import { Metadata } from 'next'
 import PrivacyPolicyPage from './PrivacyPolicyPage'
-import { seoConfig } from '@/config/seo'
+import { seoConfig, DEFAULT_OG_IMAGES } from '@/config/seo'
 import { JsonLd } from '@/components/common/JsonLd'
 
 export const metadata: Metadata = {
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     description: seoConfig.pages['privacy-policy'].description,
     url: seoConfig.pages['privacy-policy'].canonical,
     type: 'website',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: seoConfig.pages['privacy-policy'].canonical,

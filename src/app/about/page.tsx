@@ -1,6 +1,6 @@
 import { Metadata } from 'next'
 import AboutPage from './AboutPage'
-import { seoConfig } from '@/config/seo'
+import { seoConfig, DEFAULT_OG_IMAGES } from '@/config/seo'
 import { JsonLd } from '@/components/common/JsonLd'
 
 
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     description: seoConfig.pages.about.description,
     url: seoConfig.pages.about.canonical,
     type: 'website',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: seoConfig.pages.about.canonical,

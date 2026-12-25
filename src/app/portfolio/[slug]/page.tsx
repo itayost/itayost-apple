@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { SITE_TITLE_SUFFIX } from '@/config/seo'
 import { notFound } from 'next/navigation'
 import { portfolioData } from '@/data/portfolio'
 import { JsonLd } from '@/components/common/JsonLd'
@@ -34,19 +35,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${project.title} - ${project.subtitle} | תיק עבודות ITAYOST`,
-    description: project.longDescription || project.description,
+    // Short form for the result snippet: about 60 characters of title and 160 of
+    // description; the full story is on the page.
+    // `absolute`: the layout's titleTemplate would add the suffix a second time.
+    title: { absolute: `${project.title} - ${project.subtitle}${SITE_TITLE_SUFFIX}` },
+    description: project.description,
     keywords: [...project.tags, ...project.technologies, 'תיק עבודות', 'פרויקט', project.category],
     openGraph: {
       title: `${project.title} - ${project.subtitle}`,
-      description: project.longDescription || project.description,
+      description: project.description,
       type: 'article',
       url: `https://www.itayost.com/portfolio/${project.slug}`,
       images: [
         {
           url: `https://www.itayost.com${project.imageSizes?.desktop || project.image}`,
-          width: 1200,
-          height: 630,
           alt: project.title,
         },
       ],

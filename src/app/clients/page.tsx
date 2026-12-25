@@ -1,6 +1,6 @@
 import { Metadata } from 'next'
 import ClientsPage from './ClientsPage'
-import { seoConfig } from '@/config/seo'
+import { seoConfig, DEFAULT_OG_IMAGES } from '@/config/seo'
 import { JsonLd } from '@/components/common/JsonLd'
 import { portfolioData } from '@/data/portfolio'
 
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     description: seoConfig.pages.clients.description,
     url: seoConfig.pages.clients.canonical,
     type: 'website',
+    images: DEFAULT_OG_IMAGES,
   },
   alternates: {
     canonical: seoConfig.pages.clients.canonical,
