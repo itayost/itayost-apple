@@ -3,7 +3,6 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { MessageCircle, Linkedin, Facebook, Link2, Check } from 'lucide-react'
-import { bouncyEasing } from '@/constants/animations'
 
 interface ShareButtonsProps {
   url: string
@@ -58,7 +57,7 @@ export function ShareButtons({ url, title, className = '' }: ShareButtonsProps) 
     <div className={`${className}`}>
       <h3 className="mb-3 text-sm font-bold text-pad-red">שתפו את המאמר</h3>
       <div className="flex gap-2">
-        {shareLinks.map((link, index) => (
+        {shareLinks.map((link) => (
           <a
             key={link.label}
             href={link.href}

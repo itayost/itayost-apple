@@ -20,7 +20,7 @@ const formatDate = (iso: string) =>
 export default function BlogListingClient({ posts }: BlogListingClientProps) {
   const [selectedCategory, setSelectedCategory] = useState('all')
 
-  // Use centralized blog categories from lib/blog.ts
+  // Use centralized blog categories from lib/blog-constants.ts
   const countFor = (categoryId: string) =>
     categoryId === 'all' ? posts.length : posts.filter((post) => post.category === categoryId).length
 

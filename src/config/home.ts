@@ -10,7 +10,7 @@ export interface ChaosNote {
   circled?: string
 }
 
-export interface AppNavItem {
+interface AppNavItem {
   key: string
   label: string
   badge?: number
@@ -34,18 +34,18 @@ export interface AppActivity {
   time: string
 }
 
-export interface AppQuickStat {
+interface AppQuickStat {
   label: string
   value: number
   tone: 'blue' | 'green' | 'orange'
 }
 
-export interface AppAppointment {
+interface AppAppointment {
   time: string
   label: string
 }
 
-export interface PainLine {
+interface PainLine {
   pain: string
   fix: string
   href: string

@@ -21,22 +21,8 @@ export const CRMLeadSchema = z.object({
 
 export type CRMLead = z.infer<typeof CRMLeadSchema>
 
-// Contact Page Form Schema
-export const ContactPageFormSchema = z.object({
-  name: z.string().min(1, 'נא להזין שם'),
-  email: z.string().email('אימייל לא תקין').optional(),
-  phone: z.string().min(1, 'נא להזין מספר טלפון'),
-  company: z.string().optional(),
-  service: z.string().min(1, 'נא לבחור שירות'),
-  budget: z.string().optional(),
-  timeline: z.string().optional(),
-  message: z.string().min(1, 'נא להזין הודעה')
-})
-
-export type ContactPageForm = z.infer<typeof ContactPageFormSchema>
-
 // Homepage Contact Section Form Schema
-export const HomepageContactFormSchema = z.object({
+const HomepageContactFormSchema = z.object({
   name: z.string().min(1, 'נא להזין שם'),
   phone: z.string().min(1, 'נא להזין מספר טלפון'),
   email: z.string().email('אימייל לא תקין').optional(),
@@ -77,7 +63,7 @@ function safeErrorMessage(input: unknown): string {
  * Submit lead to CRM system via API route
  * This now goes through our server-side API for security
  */
-export async function submitLead(lead: CRMLead): Promise<CRMResponse> {
+async function submitLead(lead: CRMLead): Promise<CRMResponse> {
   try {
     const response = await fetch('/api/leads', {
       method: 'POST',
@@ -117,46 +103,9 @@ export async function submitLead(lead: CRMLead): Promise<CRMResponse> {
 }
 
 /**
- * Convert budget string to number
- */
-function convertBudgetToNumber(budget: string): number | undefined {
-  if (!budget || budget.trim() === '') return undefined
-
-  // Extract numbers from budget strings like "₪5,000 - ₪15,000" or "עד ₪5,000"
-  const match = budget.match(/(\d{1,3}(?:,\d{3})*)/g)
-  if (match && match.length > 0) {
-    // Take the first number (minimum) from range
-    const firstNumber = match[0].replace(/,/g, '')
-    return parseInt(firstNumber, 10)
-  }
-  return undefined
-}
-
-/**
- * Convert Contact Page form data to CRM lead format
- */
-export function mapContactPageToCRM(formData: ContactPageForm): CRMLead {
-  return {
-    name: formData.name,
-    phone: formData.phone,
-    notes: [
-      formData.timeline && `לוח זמנים: ${formData.timeline}`,
-      `הודעה: ${formData.message}`
-    ].filter(Boolean).join('\n\n'),
-    source: 'WEBSITE',
-    ...(formData.email?.trim() && { email: formData.email.trim() }),
-    ...(formData.company?.trim() && { company: formData.company.trim() }),
-    ...(formData.service?.trim() && { projectType: formData.service.trim() }),
-    ...(formData.budget?.trim() && {
-      estimatedBudget: convertBudgetToNumber(formData.budget)
-    }),
-  }
-}
-
-/**
  * Convert Homepage Contact form data to CRM lead format
  */
-export function mapHomepageContactToCRM(formData: HomepageContactForm): CRMLead {
+function mapHomepageContactToCRM(formData: HomepageContactForm): CRMLead {
   return {
     name: formData.name,
     phone: formData.phone,
@@ -164,37 +113,6 @@ export function mapHomepageContactToCRM(formData: HomepageContactForm): CRMLead 
     ...(formData.message?.trim() && { notes: formData.message.trim() }),
     ...(formData.email?.trim() && { email: formData.email.trim() }),
     ...(formData.subject?.trim() && { projectType: formData.subject.trim() }),
-  }
-}
-
-/**
- * Submit Contact Page form
- */
-export async function submitContactPageForm(formData: ContactPageForm): Promise<CRMResponse> {
-  try {
-    // Validate form data
-    const validatedData = ContactPageFormSchema.parse(formData)
-
-    // Convert to CRM format
-    const crmLead = mapContactPageToCRM(validatedData)
-
-    // Validate CRM data
-    const validatedCRMLead = CRMLeadSchema.parse(crmLead)
-
-    // Submit to CRM
-    return await submitLead(validatedCRMLead)
-  } catch (error) {
-    if (error instanceof z.ZodError) {
-      const firstError = error.issues[0]
-      return {
-        success: false,
-        error: firstError?.message ?? 'שגיאה בעיבוד הטופס'
-      }
-    }
-    return {
-      success: false,
-      error: 'שגיאה בעיבוד הטופס'
-    }
   }
 }
 

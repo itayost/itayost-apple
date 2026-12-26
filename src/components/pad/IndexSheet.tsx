@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-export interface IndexSheetRow {
+interface IndexSheetRow {
   key: string
   label: ReactNode
   value: ReactNode

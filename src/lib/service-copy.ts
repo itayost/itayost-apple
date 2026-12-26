@@ -1,7 +1,7 @@
 // Presentation helpers for long service copy. They only cut the existing text
 // into pieces for layout; the words themselves are never changed (SEO copy).
 
-export interface CopyPart {
+interface CopyPart {
   text: string
   isCitation: boolean
 }

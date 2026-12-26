@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next'
-import Script from 'next/script'
 import './globals.css'
 import '../styles/mobile-first.css'
 import { Navigation } from '@/components/layout/Navigation'

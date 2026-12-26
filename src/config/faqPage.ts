@@ -4,12 +4,12 @@
 // under which printed heading.
 import { seoConfig } from '@/config/seo'
 
-export interface FaqClause {
+interface FaqClause {
   question: string
   answer: string
 }
 
-export interface FaqSection {
+interface FaqSection {
   id: string
   label: string
   heading: string

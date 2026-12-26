@@ -21,7 +21,7 @@ const isPostHogAvailable = (): boolean => {
 let warnedGAUnavailable = false
 
 // Base function to track any event — sends to both GA4 and PostHog
-export const trackEvent = (
+const trackEvent = (
   eventName: AnalyticsEventName,
   params: Record<string, string | number | boolean | undefined> = {}
 ): void => {

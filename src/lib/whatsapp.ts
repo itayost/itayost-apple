@@ -4,9 +4,9 @@
 // coming from the website (the opener text is how site-sourced leads
 // announce themselves in the WhatsApp inbox).
 
-export const WHATSAPP_PHONE_INTL = '972544994417'
+const WHATSAPP_PHONE_INTL = '972544994417'
 export const PHONE_TEL_HREF = 'tel:0544994417'
-export const DEFAULT_WHATSAPP_MESSAGE = 'היי, הגעתי מהאתר ואשמח לשמוע פרטים'
+const DEFAULT_WHATSAPP_MESSAGE = 'היי, הגעתי מהאתר ואשמח לשמוע פרטים'
 
 export const buildWhatsAppUrl = (
   message: string = DEFAULT_WHATSAPP_MESSAGE

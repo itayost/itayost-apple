@@ -32,9 +32,9 @@ const FIELD_BY_SLUG: Record<string, string> = {
 
 const DEFAULT_FIELD = 'עסקים קטנים'
 
-export const fieldFor = (slug: string): string => FIELD_BY_SLUG[slug] ?? DEFAULT_FIELD
+const fieldFor = (slug: string): string => FIELD_BY_SLUG[slug] ?? DEFAULT_FIELD
 
-export const WHAT_WAS_BUILT: Record<PortfolioItem['category'], string> = {
+const WHAT_WAS_BUILT: Record<PortfolioItem['category'], string> = {
   system: 'מערכת ניהול',
   web: 'אתר',
   mobile: 'אפליקציה',
@@ -79,15 +79,11 @@ export const workLogByYear = (): Array<{ year: string; entries: WorkLogEntry[] }
 export const workLogSummary = () => {
   const entries = portfolioData.map(toEntry)
   const fields = [...new Set(entries.map((entry) => entry.field))]
-  const years = entries.map((entry) => Number(entry.year))
   const counts = fields
     .map((field) => ({ field, count: entries.filter((entry) => entry.field === field).length }))
     .sort((a, b) => b.count - a.count)
   return {
     projects: entries.length,
-    fields: fields.length,
-    firstYear: Math.min(...years),
-    lastYear: Math.max(...years),
     counts,
   }
 }
@@ -99,7 +95,6 @@ export const clientsPageCopy = {
   logLabel: 'יומן עבודה',
   indexTitle: 'תוכן התיק',
   projectsLabel: 'פרויקטים',
-  fieldsLabel: 'תחומים',
   ctaTitle: 'רוצים שהפרויקט שלכם יהיה השורה הבאה?',
   ctaText: 'שיחה קצרה בלי התחייבות, ותקבלו תשובה ישירה על עלות וזמנים',
   ctaButton: 'צור קשר',

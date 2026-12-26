@@ -3,9 +3,9 @@
 // (pillar page lists members; member posts link back to their pillar), so
 // adding a post to a cluster is one line here, no markdown edits.
 
-export type ClusterId = 'pricing' | 'crm' | 'websites'
+type ClusterId = 'pricing' | 'crm' | 'websites'
 
-export interface TopicCluster {
+interface TopicCluster {
   id: ClusterId
   // Guide slug under content/guides/ and /guides/[slug]
   pillarSlug: string

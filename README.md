@@ -1,6 +1,6 @@
 # 🍎 ITAYOST Apple-Style Website
 
-A modern, Hebrew RTL portfolio/business website built with Next.js 14, featuring Apple-inspired design language, smooth animations, and comprehensive SEO optimization.
+A modern, Hebrew RTL portfolio/business website built with Next.js 15, featuring Carbon Order Pad design language, smooth animations, and comprehensive SEO optimization.
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
@@ -65,7 +65,7 @@ Open [http://localhost:3000](http://localhost:3000) to see the result.
 
 ```
 src/
-├── app/                    # Next.js 14 App Router pages
+├── app/                    # Next.js 15 App Router pages
 │   ├── layout.tsx         # Root layout with navigation
 │   ├── page.tsx           # Homepage
 │   ├── services/          # Services page
@@ -73,32 +73,30 @@ src/
 │   ├── about/            # About page
 │   └── contact/          # Contact page
 ├── components/
-│   ├── ScrollAnimations/  # Apple-style animations
-│   ├── sections/         # Page sections (Hero, Services, etc.)
+│   ├── pad/              # Carbon Order Pad components
+│   ├── blog/             # Blog and guide article components
 │   ├── layout/          # Navigation & Footer
 │   ├── common/          # Reusable components
-│   └── ui/             # UI components
+│   └── service-page/   # Shared service-page components
 ├── hooks/               # Custom React hooks
-│   └── useAppleScrollEffects.ts
+│   └── useActiveSection.ts
 ├── config/             # Configuration files
 │   └── seo.ts         # SEO configuration
 ├── data/              # Static data
 ├── types/            # TypeScript types
-├── utils/           # Helper functions
+├── lib/             # Application helpers
 └── styles/         # Global styles
 ```
 
 ## 🛠️ Tech Stack
 
 ### Core
-- **Framework:** Next.js 14 (App Router)
+- **Framework:** Next.js 15 (App Router)
 - **Language:** TypeScript
 - **Styling:** Tailwind CSS
 
 ### Animation & Interactions
 - **Framer Motion:** For smooth animations
-- **GSAP:** Advanced scroll animations
-- **React Intersection Observer:** Viewport detection
 
 ### Performance
 - **Sharp:** Image optimization
@@ -112,31 +110,12 @@ src/
 
 ## 🎨 Design System
 
-### Colors
-```css
-Primary: #0071E3 (Apple Blue)
-Secondary: #BF5AF2 (Purple)
-Accent: #FF375F (Pink)
-Success: #30D158 (Green)
-Background: #FBFBFD (Off-White)
-Text: #1D1D1F (Black)
-```
-
-### Typography
-- **Headlines:** Heebo 700-800
-- **Body:** Heebo 400
-- **Captions:** Heebo 500
-
-### Components
-- Apple-style glass morphism effects
-- Smooth reveal animations
-- Gradient backgrounds
-- Rounded corners (Apple style)
+The current design system is documented in [DESIGN.md](DESIGN.md). Colors use the `pad-*` palette; typography uses Karantina for headings, Assistant for body text, and Playpen Sans Hebrew for handwriting.
 
 ## 📱 Pages
 
 ### Homepage (`/`)
-- Animated hero section with gradient mesh
+- Animated Carbon Order Pad hero
 - Services showcase
 - Portfolio preview
 - Contact CTA
@@ -236,10 +215,10 @@ Complete SEO setup including:
 
 ### Update Content
 
-1. **Homepage:** Edit `src/components/sections/Hero.tsx`
+1. **Homepage:** Edit `src/config/home.ts`
 2. **Services:** Update `src/app/services/ServicesPage.tsx`
-3. **Portfolio:** Modify `src/components/sections/Portfolio.tsx`
-4. **Contact:** Edit `src/components/sections/Contact.tsx`
+3. **Portfolio:** Modify `src/data/portfolio.ts`
+4. **Contact:** Edit `src/app/contact/ContactPage.tsx`
 
 ### Change Colors
 
@@ -247,8 +226,7 @@ Update colors in `tailwind.config.js`:
 
 ```javascript
 colors: {
-  'apple-blue': '#0071E3',
-  'apple-purple': '#BF5AF2',
+  pad: { carbon: '#2B3FD6', yellow: '#F2DF6E' },
   // Add your colors
 }
 ```
@@ -265,7 +243,7 @@ colors: {
 ### Common Issues
 
 1. **Hebrew text not displaying correctly:**
-   - Ensure Heebo font is loaded
+   - Ensure the fonts in `src/app/fonts.ts` are loaded
    - Check RTL direction in layout
 
 2. **Animations not working:**

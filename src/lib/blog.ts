@@ -5,9 +5,6 @@ import { markdownToHtml } from './markdown'
 
 const postsDirectory = path.join(process.cwd(), 'content/blog')
 
-// Re-export blog constants for server-side usage
-export { blogCategories, type BlogCategory } from './blog-constants'
-
 export interface BlogPost {
   slug: string
   title: string
@@ -22,7 +19,6 @@ export interface BlogPost {
   image?: string
   content: string
   excerpt: string
-  featured?: boolean
   schemaType?: 'howto'
   // Optional structured frontmatter that powers both the on-page UI and the
   // JSON-LD (single source of truth) so posts are more AI-citable.
@@ -79,7 +75,6 @@ export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
       image: data.image || null,
       content: contentHtml,
       excerpt: data.excerpt || excerpt,
-      featured: data.featured || false,
       schemaType: data.schemaType === 'howto' ? 'howto' : undefined,
       tldr: Array.isArray(data.tldr) ? data.tldr : undefined,
       faq: Array.isArray(data.faq) ? data.faq : undefined,
@@ -105,21 +100,6 @@ export async function getAllPosts(): Promise<BlogPost[]> {
       if (a.date < b.date) return 1
       return 0
     })
-}
-
-export async function getPostsByCategory(category: string): Promise<BlogPost[]> {
-  const allPosts = await getAllPosts()
-
-  if (category === 'all' || category === 'הכל') {
-    return allPosts
-  }
-
-  return allPosts.filter(post => post.category === category)
-}
-
-export async function getPostsByTag(tag: string): Promise<BlogPost[]> {
-  const allPosts = await getAllPosts()
-  return allPosts.filter(post => post.tags.includes(tag))
 }
 
 // Calculate reading time based on word count (average 200 words per minute for Hebrew)
@@ -153,11 +133,4 @@ export async function getRelatedPosts(post: BlogPost, limit: number = 3): Promis
     .map(item => item.post)
 
   return related
-}
-
-// Get featured posts for homepage or highlights
-export async function getFeaturedPosts(limit?: number): Promise<BlogPost[]> {
-  const allPosts = await getAllPosts()
-  const featured = allPosts.filter(post => post.featured)
-  return limit ? featured.slice(0, limit) : featured
 }

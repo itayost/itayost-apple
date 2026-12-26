@@ -1,5 +1,7 @@
 # SEO Loop: the operating manual
 
+The curated statistics reference bank is in [statistics-bank.json](./statistics-bank.json). It is editorial research (last re-checked 2026-11-18), not runtime application data. Re-verify sources before publishing new claims.
+
 This file is the whole job description for the scheduled SEO sessions on itayost.com. A session follows it step by step; a person can read it to know exactly what the loop does and does not do.
 
 **Goal:** more Organic Leads per month (definitions in [`CONTEXT.md`](../CONTEXT.md)). Rankings, clicks and CTR are the levers we measure weekly, never the goal.

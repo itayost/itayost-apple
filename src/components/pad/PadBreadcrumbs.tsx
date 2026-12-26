@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { ChevronLeft, Home } from 'lucide-react'
 
-export interface PadCrumb {
+interface PadCrumb {
   label: string
   href?: string
 }

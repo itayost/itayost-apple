@@ -15,5 +15,3 @@ export const blogCategories = [
   { id: 'מסחר אלקטרוני', label: 'מסחר אלקטרוני' },
   { id: 'SEO ושיווק', label: 'SEO ושיווק' },
 ] as const
-
-export type BlogCategory = typeof blogCategories[number]

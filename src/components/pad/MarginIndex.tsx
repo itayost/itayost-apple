@@ -3,7 +3,7 @@
 import { useMemo } from 'react'
 import { useActiveSection } from '@/hooks/useActiveSection'
 
-export interface MarginIndexItem {
+interface MarginIndexItem {
   id: string
   title: string
 }

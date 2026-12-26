@@ -1,7 +1,7 @@
 import { Assistant, Karantina, Playpen_Sans_Hebrew } from 'next/font/google'
 
 // Printed-form display face: the headings of the order pad. Carries the LCP h1.
-export const karantina = Karantina({
+const karantina = Karantina({
   subsets: ['hebrew', 'latin'],
   weight: ['400', '700'],
   variable: '--font-pad-display',
@@ -11,7 +11,7 @@ export const karantina = Karantina({
 })
 
 // Body and UI face for the whole site.
-export const assistant = Assistant({
+const assistant = Assistant({
   subsets: ['hebrew', 'latin'],
   weight: ['400', '600', '700'],
   variable: '--font-pad-body',
@@ -21,7 +21,7 @@ export const assistant = Assistant({
 })
 
 // Ballpoint handwriting on the order sheets. Decorative, never preloaded.
-export const playpen = Playpen_Sans_Hebrew({
+const playpen = Playpen_Sans_Hebrew({
   subsets: ['hebrew', 'latin'],
   weight: ['400', '600'],
   variable: '--font-pad-hand',

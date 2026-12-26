@@ -49,13 +49,6 @@ async function hogqlQuery(apiKey: string, projectId: string, query: string) {
 const PRODUCTION_HOSTS = ['www.itayost.com', 'itayost.com']
 const ON_SITE = `properties.$host IN (${PRODUCTION_HOSTS.map((host) => `'${host}'`).join(', ')})`
 
-// Helper: format dates
-function daysAgo(n: number): string {
-  const d = new Date()
-  d.setDate(d.getDate() - n)
-  return d.toISOString().split('T')[0] as string
-}
-
 // ============ REPORT TYPES ============
 
 // 1. User journey: most common page sequences
