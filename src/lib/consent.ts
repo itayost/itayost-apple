@@ -5,7 +5,7 @@
 // keep no visitor id, and MarketingBeacon counts tagged landings without one, so they run regardless.
 
 export type Consent = { analytics: boolean; marketing: boolean; decidedAt: string; version: number }
-export type Tracker = 'ga4' | 'posthog' | 'clarity' | 'metaPixel'
+type Tracker = 'ga4' | 'posthog' | 'clarity' | 'metaPixel'
 
 // Raised when what a choice covers changes, so every visitor is asked again.
 const VERSION = 1

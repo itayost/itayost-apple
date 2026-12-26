@@ -1,6 +1,5 @@
 // Services data for service landing pages - Hebrew content
 export interface ServiceFeature {
-  icon: string
   title: string
   description: string
 }
@@ -24,12 +23,6 @@ export interface Service {
   tagline: string
   description: string
   longDescription: string
-  icon: string
-  lucideIcon: string // Lucide icon name for UI components
-  color: string // Solid brand color: brand-blue, brand-orange, brand-green, brand-navy
-  pattern: string // Background pattern: dots, circles, lines, waves, none
-  accentColor: string // For decorative elements
-  featured: boolean // Show on homepage (max 4)
   displayOrder: number // Sort order for lists
   features: ServiceFeature[]
   process: ServiceProcess[]
@@ -53,41 +46,29 @@ export const servicesData: Service[] = [
     tagline: 'אתר מהיר שמביא לקוחות, לא סתם כרטיס ביקור דיגיטלי',
     description: 'בניית אתרים מקצועיים עם הטכנולוגיות המתקדמות ביותר - Next.js, React, TypeScript. אתרים שנטענים תוך שנייה, מדורגים גבוה בגוגל וממירים מבקרים ללקוחות.',
     longDescription: 'מתמחה בפיתוח אתרים מודרניים עם Next.js 14 - הפריימוורק המוביל מבית Vercel. בניגוד לוורדפרס (שבו נמצאו 11,334 פרצות אבטחה ב-2025 לפי Patchstack), Next.js מציע מהירות יוצאת דופן, אבטחה מובנית וSEO מעולה. לפי מחקר של Deloitte ו-Google, שיפור של 0.1 שנייה במהירות אתר המובייל הגדיל המרות בקמעונאות ב-8.4%. כל אתר שאני בונה מותאם למובייל מלכתחילה (כ-60% מהגלישה בעולם היא ממובייל לפי StatCounter 2025), תומך בעברית RTL ברמה הגבוהה ביותר, ומאופטם למנועי חיפוש מהיום הראשון.',
-    icon: '💻',
-    lucideIcon: 'Code2',
-    color: 'brand-blue',
-    pattern: 'dots',
-    accentColor: 'brand-orange',
-    featured: true,
     displayOrder: 3,
     features: [
       {
-        icon: '⚡',
         title: 'מהירות יוצאת דופן',
         description: 'אתרים שנטענים תוך פחות משנייה. מהירות = SEO טוב יותר + חווית משתמש מעולה'
       },
       {
-        icon: '🔒',
         title: 'אבטחה ללא פשרות',
         description: 'SSL מובנה, הגנה מפני התקפות, גיבויים אוטומטיים'
       },
       {
-        icon: '📱',
         title: 'מובייל ראשון',
         description: 'עיצוב רספונסיבי מושלם. נראה ועובד מעולה על כל מכשיר'
       },
       {
-        icon: '🔍',
         title: 'SEO מובנה',
         description: 'מבנה HTML תקין, מטא תגים, sitemap אוטומטי. גוגל יאהב את האתר'
       },
       {
-        icon: '🌐',
         title: 'תמיכה מלאה בעברית',
         description: 'RTL מושלם, טיפוגרפיה עברית מקצועית'
       },
       {
-        icon: '🎨',
         title: 'עיצוב מותאם אישית',
         description: 'לא תבניות גנריות. עיצוב ייחודי שמשקף את המותג שלך'
       }
@@ -179,41 +160,29 @@ export const servicesData: Service[] = [
     tagline: 'חנות אונליין שעובדת בשבילכם 24/7',
     description: 'בניית חנויות אונליין מותאמות עם מערכות תשלום ישראליות (Bit, PayBox), משלוחים, ניהול מלאי ודוחות.',
     longDescription: 'שוק המסחר האלקטרוני בישראל הסתכם בכ-$10.2 מיליארד ב-2025 (ECDB, 2025). כ-59% ממכירות המסחר המקוון בעולם נעשות במובייל (Statista, 2025), ושיעור נטישת העגלה הממוצע הוא 70.22% (Baymard Institute, 2025) - לכן חנות מותאמת עם UX מצוין היא קריטית. אני בונה חנויות עם שליטה מלאה, תשלומים ישראליים מובנים (Bit, PayBox) והקוד בבעלותך. תמחור: עלות הקמה חד פעמית + דמי ניהול חודשיים קבועים שמכסים אחסון, גיבויים ותחזוקה - בלי לשלם לפי כמות מוצרים או הזמנות.',
-    icon: '🛒',
-    lucideIcon: 'ShoppingCart',
-    color: 'brand-green',
-    pattern: 'circles',
-    accentColor: 'brand-blue',
-    featured: false,
     displayOrder: 5,
     features: [
       {
-        icon: '💳',
         title: 'תשלומים ישראליים',
         description: 'Bit, PayBox, Tranzila, Meshulam, כרטיסי אשראי'
       },
       {
-        icon: '📦',
         title: 'ניהול מלאי',
         description: 'ניהול בזמן אמת, קטגוריות, וריאציות, תמונות'
       },
       {
-        icon: '🚚',
         title: 'משלוחים ישראליים',
         description: 'דואר ישראל, Chita, Baldar. חישוב אוטומטי'
       },
       {
-        icon: '🎟️',
         title: 'קופונים והנחות',
         description: 'מערכת קופונים, הנחות, מבצעים מתוזמנים'
       },
       {
-        icon: '👥',
         title: 'אזור לקוחות',
         description: 'רישום, היסטוריית הזמנות, מעקב משלוחים'
       },
       {
-        icon: '📊',
         title: 'דוחות',
         description: 'דוחות מכירות, מוצרים פופולריים, אנליטיקס'
       }
@@ -305,41 +274,29 @@ export const servicesData: Service[] = [
     tagline: 'CRM מותאם לעסק — בעברית מלאה, ללא עמלת מושב לכל משתמש',
     description: 'בניית מערכת CRM מותאמת אישית לניהול לקוחות, עסקאות, משימות ואוטומציה. עברית מלאה, חיבור ישיר למפתח, ללא עמלת מושב לכל משתמש.',
     longDescription: 'בניית מערכת CRM מותאמת אישית היא לב העסק. הטמעת CRM מחזירה בממוצע $3.10 על כל דולר שמושקע (Nucleus Research, 2023). 51% מהתשואה הזאת מגיעים מחיסכון בזמן עבודה ומייעול תהליכים, והגדלת ההכנסות היא הרכיב שתורם הכי מעט (Nucleus Research, 2024). כלומר, CRM מחזיר את עצמו רק כשהצוות באמת עובד איתו, ופתרונות גנריים כמו HubSpot או Salesforce לא תמיד מתאימים לתהליך שלך וגובים עמלת מושב חודשית שגדלה עם הצוות. לכן אני בונה מערכות CRM לפי הזמנה שמתאימות בדיוק לתהליכי העבודה שלך. ניהול לידים, מעקב אחר עסקאות, אוטומציות, תזכורות, דוחות - הכל במקום אחד, בעברית, ב-RTL. המערכת משתלבת עם הכלים הקיימים שלך (דואר, לוח שנה, WhatsApp Business, מערכות הנהלת חשבונות בישראליות) ונגישה מכל מכשיר. תמחור ברור: עלות הקמה חד פעמית בפיתוח + דמי ניהול חודשיים קבועים שמכסים אחסון, גיבויים ותחזוקה - בלי לקנות מושב לכל משתמש כמו ב-Monday/HubSpot, כך שהעלות לא גדלה כשהצוות מתרחב. הקוד והנתונים שלך, ללא תלות בספק, מתאים לעסקים בישראל שמחפשים פתרון CRM בעברית עם הטמעה צמודה.',
-    icon: '📊',
-    lucideIcon: 'BarChart3',
-    color: 'brand-navy',
-    pattern: 'lines',
-    accentColor: 'brand-orange',
-    featured: true,
     displayOrder: 1,
     features: [
       {
-        icon: '👥',
         title: 'ניהול לקוחות מרכזי',
         description: 'כל המידע על הלקוח במקום אחד. היסטוריה, קבצים, הערות, עסקאות'
       },
       {
-        icon: '💼',
         title: 'מעקב אחר עסקאות',
         description: 'משפך מכירות ויזואלי. ממשק גרירה (Drag & Drop), חישובים אוטומטיים'
       },
       {
-        icon: '🤖',
         title: 'אוטומציות חכמות',
         description: 'תזכורות אוטומטיות, משימות, מיילים. חוסכת שעות עבודה'
       },
       {
-        icon: '📧',
         title: 'אינטגרציית דואר',
         description: 'כל התכתבות עם הלקוח נשמרת אוטומטית במערכת'
       },
       {
-        icon: '📈',
         title: 'דוחות ואנליטיקס',
         description: 'דוחות מכירות, ביצועי צוות, תחזיות. החלטות מבוססות נתונים'
       },
       {
-        icon: '📱',
         title: 'נגיש מכל מקום',
         description: 'אפליקציה מותאמת למובייל. עבוד מהבית, מהלקוח, מכל מקום'
       }
@@ -447,41 +404,29 @@ export const servicesData: Service[] = [
     tagline: 'עיצוב שמרגיש נכון ומעודד פעולה',
     description: 'עיצוב ממשקים ומסעות משתמש עם דגש על המרה. מבוסס על מחקר, נתונים ועקרונות פסיכולוגיה.',
     longDescription: 'עיצוב טוב הוא לא רק יפה - הוא עובד. חברות ברבעון העליון של מדד העיצוב של McKinsey הגדילו הכנסות ב-32 נקודות אחוז יותר מהמתחרות שלהן לאורך 5 שנים (McKinsey, 2018). משתמשים מגבשים דעה על המראה של אתר תוך 50 מילישניות בלבד (Carleton University, 2006), ובמחקר של סטנפורד המראה היה הגורם שהוזכר הכי הרבה כשאנשים העריכו את האמינות של אתר (Stanford, 2002). חברות מובלות עיצוב הכו את מדד S&P 500 ב-211% לאורך 10 שנים (Design Management Institute). הגישה שלי מבוססת על מחקר, נתונים ופסיכולוגיה של המרה. אני עובד עם Figma ומתמחה בעיצוב ממשקים מורכבים. כל עיצוב עובר בדיקות עם 5 משתמשים - מספיק לגלות 85% מבעיות השימושיות (Nielsen Norman Group).',
-    icon: '🎨',
-    lucideIcon: 'Palette',
-    color: 'brand-orange',
-    pattern: 'waves',
-    accentColor: 'brand-blue',
-    featured: false,
     displayOrder: 6,
     features: [
       {
-        icon: '🔍',
         title: 'מחקר משתמשים',
         description: 'מבין מי הלקוחות שלך ומה הם צריכים. לא משערים'
       },
       {
-        icon: '📱',
         title: 'עיצוב רספונסיבי',
         description: 'כל מסך מעוצב בנפרד. לא סתם התאמה למובייל'
       },
       {
-        icon: '🎯',
         title: 'אופטימיזציה להמרה',
         description: 'כל אלמנט מעוצב כדי להוביל לפעולה. CRO מובנה'
       },
       {
-        icon: '♿',
         title: 'נגישות מלאה',
         description: 'עיצוב נגיש לכולם. עומד בתקני WCAG 2.1'
       },
       {
-        icon: '🧪',
         title: 'בדיקות משתמשים',
         description: 'מבדיקים את העיצוב עם משתמשים אמיתיים לפני פיתוח'
       },
       {
-        icon: '📐',
         title: 'מערכת עיצוב',
         description: 'Design system מלא. עקביות מושלמת בכל העמודים'
       }
@@ -585,41 +530,29 @@ export const servicesData: Service[] = [
     tagline: 'דף אחד ממוקד שהופך מבקרים ללקוחות',
     description: 'דפי נחיתה ממירים לקמפיינים, השקות מוצרים ומבצעים. עיצוב + פיתוח מהיר תוך 3-7 ימים.',
     longDescription: 'דף נחיתה טוב הוא מכונת המרה. שיעור ההמרה החציוני בדפי נחיתה הוא 6.6% (Unbounce, 2024 - 41,000 דפים, 464 מיליון מבקרים), ודפים בשפה פשוטה ממירים 11.1% לעומת 5.3% בשפה מורכבת. בניגוד לאתר מלא, דף נחיתה ממוקד במטרה אחת: להביא לפעולה. אני בונה דפי נחיתה מהירים (נטענים תוך שנייה - כי 53% מהמבקרים עוזבים אחרי 3 שניות, Google), ממירים (עיצוב CRO) ומאופטמים למודעות. כל דף כולל A/B Testing (שיפור של עד 30% בהמרות לפי VWO), אנליטיקס מתקדם ואופטימיזציה שוטפת.',
-    icon: '🎯',
-    lucideIcon: 'Target',
-    color: 'brand-orange',
-    pattern: 'none',
-    accentColor: 'brand-green',
-    featured: false,
     displayOrder: 7,
     features: [
       {
-        icon: '⚡',
         title: 'בנייה מהירה',
         description: '3-7 ימים מרעיון לדף חי. מושלם לקמפיינים'
       },
       {
-        icon: '💰',
         title: 'אופטימיזציה להמרה',
         description: 'עיצוב מבוסס CRO. כל אלמנט בדוק וממיר'
       },
       {
-        icon: '📊',
         title: 'אנליטיקס מתקדם',
         description: 'מעקב אחר כל קליק. יודע מה עובד ומה לא'
       },
       {
-        icon: '🧪',
         title: 'A/B Testing',
         description: 'בודק גרסאות שונות. משפר ללא הפסקה'
       },
       {
-        icon: '📱',
         title: 'מותאם למובייל',
         description: '80% מהמודעות נפתחות במובייל. הדף שלכם מוכן'
       },
       {
-        icon: '🔗',
         title: 'אינטגרציות',
         description: 'חיבור ישיר ל-CRM, אימייל, מערכות תשלום'
       }
@@ -705,41 +638,29 @@ export const servicesData: Service[] = [
     tagline: 'תנו למחשב לעשות את העבודה המשעממת',
     description: 'אוטומציה של תהליכים עסקיים, חיבור בין מערכות קיימות, והפחתת עבודה ידנית חוזרת.',
     longDescription: 'תפסיקו לעשות ידנית מה שמחשב יכול לעשות בשבילכם. 53% מהעובדים מעריכים שאוטומציה יכולה לחסוך להם עד שעתיים ביום, כ-240 שעות בשנה (WorkMarket, 2017). שיעור הטעויות הממוצע בהזנת נתונים ידנית הוא כ-1% (Quality Magazine, 2022), ובתהליך אוטומטי אין הקלדה חוזרת שבה הטעויות נוצרות. אני מחבר בין הכלים שאתם כבר משתמשים בהם (Gmail, Google Sheets, WhatsApp, CRM) ויוצר תהליכים שעובדים בלי מגע יד אדם.',
-    icon: '⚡',
-    lucideIcon: 'Zap',
-    color: 'brand-green',
-    pattern: 'waves',
-    accentColor: 'brand-blue',
-    featured: true,
     displayOrder: 2,
     features: [
       {
-        icon: '🔗',
         title: 'חיבור מערכות',
         description: 'מחברים Gmail, Sheets, CRM, WhatsApp - הכל עובד ביחד'
       },
       {
-        icon: '⏰',
         title: 'חיסכון בזמן',
         description: 'משימות שלוקחות שעות נעשות תוך שניות, אוטומטית'
       },
       {
-        icon: '🤖',
         title: 'תהליכים אוטומטיים',
         description: 'מיילים, תזכורות, עדכונים - בלי מגע יד'
       },
       {
-        icon: '📊',
         title: 'דוחות אוטומטיים',
         description: 'דוחות יומיים/שבועיים נשלחים אליכם אוטומטית'
       },
       {
-        icon: '🔔',
         title: 'התראות חכמות',
         description: 'קבלו התראה כשמשהו חשוב קורה בעסק'
       },
       {
-        icon: '💡',
         title: 'ללא קוד',
         description: 'אתם יכולים לשנות ולהתאים בעצמכם אחרי ההדרכה'
       }
@@ -835,41 +756,29 @@ export const servicesData: Service[] = [
     tagline: 'אפליקציה אחת שעובדת על כל מכשיר',
     description: 'פיתוח אפליקציות מובייל Cross-Platform עם React Native. אפליקציה אחת שעובדת על כל המכשירים.',
     longDescription: 'אפליקציות מובייל שנראות ומרגישות נייטיביות - גם ב-iOS וגם ב-Android. מהניסיון שלי, אפליקציה אחת ב-React Native חוסכת בדרך כלל 30-40% מהעלות לעומת שתי אפליקציות Native נפרדות, ו-React Native הוא אחד משני הפריימוורקים חוצי-הפלטפורמות הנפוצים ביותר (Stack Overflow Developer Survey, 2024). אני משתמש ב-React Native ו-Expo כדי לפתח אפליקציה אחת שעובדת על כל המכשירים. טיפ: משתמשים שקיבלו Push Notifications ב-90 הימים הראשונים נשמרו בשיעור גבוה כמעט פי 3 (Airship, 2017).',
-    icon: '📱',
-    lucideIcon: 'Smartphone',
-    color: 'brand-navy',
-    pattern: 'dots',
-    accentColor: 'brand-orange',
-    featured: true,
     displayOrder: 4,
     features: [
       {
-        icon: '🍎',
         title: 'iOS + Android',
         description: 'אפליקציה אחת שעובדת על כל המכשירים'
       },
       {
-        icon: '⚡',
         title: 'ביצועים נייטיביים',
         description: 'מהירות וחלקות כמו אפליקציה נייטיבית'
       },
       {
-        icon: '🔔',
         title: 'Push Notifications',
         description: 'התראות לייב ללקוחות שלכם'
       },
       {
-        icon: '📍',
         title: 'מיקום ומפות',
         description: 'GPS, מפות, ניווט - מובנה באפליקציה'
       },
       {
-        icon: '📷',
         title: 'מצלמה וגלריה',
         description: 'גישה למצלמה, העלאת תמונות, סריקה'
       },
       {
-        icon: '🏪',
         title: 'העלאה לחנויות',
         description: 'מטפל בכל תהליך ההעלאה ל-App Store ו-Google Play'
       }
@@ -963,28 +872,12 @@ export const servicesData: Service[] = [
   }
 ]
 
-// Legacy export for compatibility
-export const services = servicesData.map(s => ({
-  id: s.id,
-  icon: s.icon,
-  title: s.name,
-  description: s.description,
-  features: s.features.map(f => f.title)
-}))
-
 export const getServiceBySlug = (slug: string): Service | undefined => {
   return servicesData.find(service => service.slug === slug)
 }
 
 export const getAllServices = (): Service[] => {
   return servicesData
-}
-
-// Get featured services for homepage (sorted by displayOrder)
-export const getFeaturedServices = (): Service[] => {
-  return servicesData
-    .filter(s => s.featured)
-    .sort((a, b) => a.displayOrder - b.displayOrder)
 }
 
 // Get all services sorted by displayOrder
@@ -1010,5 +903,3 @@ export const getRelatedServices = (serviceId: string): Service[] => {
     .map(id => servicesData.find(s => s.id === id))
     .filter((s): s is Service => s !== undefined)
 }
-
-export default servicesData

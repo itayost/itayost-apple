@@ -18,9 +18,9 @@ export interface SearchRow {
   changes?: { clicks: number; impressions: number; ctr: number; position: number } | null
 }
 
-export type ClusterId = 'crm' | 'automations' | 'maintenance' | 'apps' | 'landing-pages' | 'websites' | 'other'
+type ClusterId = 'crm' | 'automations' | 'maintenance' | 'apps' | 'landing-pages' | 'websites' | 'other'
 
-export interface ClusterRule {
+interface ClusterRule {
   id: ClusterId
   /** Queries that belong to the cluster. */
   query: RegExp
@@ -32,7 +32,7 @@ export interface ClusterRule {
 
 // Search-intent clusters from CONTEXT.md. Order matters: the first match wins,
 // so the narrow intents come before the broad "websites" one.
-export const CLUSTER_RULES: ClusterRule[] = [
+const CLUSTER_RULES: ClusterRule[] = [
   {
     id: 'crm',
     query: /crm|סי אר אם|ניהול לקוחות|מערכת ניהול/i,
@@ -72,9 +72,9 @@ export const CLUSTER_RULES: ClusterRule[] = [
 ]
 
 /** Brand searches are already won; they never count as opportunities. */
-export const BRAND = /itayost|איתי אוסט|איתי אוסטרייך|itay ost/i
+const BRAND = /itayost|איתי אוסט|איתי אוסטרייך|itay ost/i
 
-export interface Thresholds {
+interface Thresholds {
   /** Minimum impressions in the window for a row to be considered at all. */
   minImpressions: number
   /** Positions that count as "striking distance" (page 1 bottom to page 2). */
@@ -90,7 +90,7 @@ export interface Thresholds {
   cannibalMinImpressions: number
 }
 
-export const DEFAULT_THRESHOLDS: Thresholds = {
+const DEFAULT_THRESHOLDS: Thresholds = {
   minImpressions: 30,
   strikingFrom: 4,
   strikingTo: 15,
@@ -108,7 +108,7 @@ const FALLBACK_CTR: Record<number, number> = {
 const FALLBACK_PAGE_TWO = 0.8
 const MIN_ROWS_PER_BUCKET = 5
 
-export function pathOf(url: string | undefined): string {
+function pathOf(url: string | undefined): string {
   if (!url) return ''
   try {
     return new URL(url).pathname.replace(/\/$/, '') || '/'
@@ -152,9 +152,9 @@ export function expectedCtrCurve(rows: SearchRow[], minImpressions: number): (po
   }
 }
 
-export type OpportunityType = 'striking-distance' | 'ctr-gap' | 'decay' | 'cannibalization' | 'wrong-page'
+type OpportunityType = 'striking-distance' | 'ctr-gap' | 'decay' | 'cannibalization' | 'wrong-page'
 
-export interface Opportunity {
+interface Opportunity {
   type: OpportunityType
   cluster: ClusterId
   query?: string
@@ -320,7 +320,7 @@ export function wrongPage(rows: SearchRow[], t: Thresholds = DEFAULT_THRESHOLDS)
   return out
 }
 
-export interface Snapshot {
+interface Snapshot {
   window: { days: number; start?: string; end?: string }
   totals?: { clicks: number; impressions: number; ctr: number; position: number }
   opportunities: Opportunity[]

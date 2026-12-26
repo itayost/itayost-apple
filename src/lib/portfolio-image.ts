@@ -9,6 +9,6 @@ const SOURCE_WIDTH: Record<string, number> = {
   'ta-crm': 579,
 }
 
-export const DEFAULT_SOURCE_WIDTH = 1920
+const DEFAULT_SOURCE_WIDTH = 1920
 
 export const sourceWidthFor = (slug: string): number => SOURCE_WIDTH[slug] ?? DEFAULT_SOURCE_WIDTH

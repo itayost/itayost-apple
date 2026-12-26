@@ -16,9 +16,6 @@ export interface PortfolioItem {
   }
   tags: string[]
   technologies: string[]
-  color: string
-  pattern: string
-  accentColor: string
   stats: Record<string, string>
   client: string
   year: string
@@ -32,11 +29,11 @@ export interface PortfolioItem {
 
 // Centralized categories for portfolio filtering
 export const portfolioCategories = [
-  { id: 'all', label: 'הכל', value: 'all' },
-  { id: 'web', label: 'אתרים', value: 'web' },
-  { id: 'system', label: 'מערכות', value: 'system' },
-  { id: 'mobile', label: 'אפליקציות', value: 'mobile' },
-  { id: 'ecommerce', label: 'חנויות', value: 'ecommerce' },
+  { id: 'all', label: 'הכל' },
+  { id: 'web', label: 'אתרים' },
+  { id: 'system', label: 'מערכות' },
+  { id: 'mobile', label: 'אפליקציות' },
+  { id: 'ecommerce', label: 'חנויות' },
 ] as const
 
 // Portfolio data with real projects. Array order is display order on /portfolio;
@@ -61,9 +58,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Supabase', 'WhatsApp', 'Framer Motion', 'RTL'],
     technologies: ['Next.js', 'Supabase', 'Tailwind'],
-    color: 'brand-green',
-    pattern: 'dots',
-    accentColor: 'brand-blue',
     stats: {
       trainees: '100+',
       assessments: '500+',
@@ -108,9 +102,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Supabase', 'PostgreSQL', 'Gmail API', 'WhatsApp'],
     technologies: ['Next.js', 'Supabase', 'Google API'],
-    color: 'brand-blue',
-    pattern: 'lines',
-    accentColor: 'brand-orange',
     stats: {},
     client: 'Invoxa',
     year: '2026',
@@ -147,9 +138,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Supabase', 'Mux', 'next-intl', 'PayPlus'],
     technologies: ['Next.js', 'Supabase', 'Mux'],
-    color: 'brand-orange',
-    pattern: 'dots',
-    accentColor: 'brand-navy',
     stats: {},
     client: 'מסוב תרבות',
     year: '2026',
@@ -186,9 +174,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Supabase', 'PostgreSQL', 'RTL'],
     technologies: ['Next.js', 'Supabase', 'Vercel'],
-    color: 'brand-blue',
-    pattern: 'dots',
-    accentColor: 'brand-green',
     stats: {},
     client: 'CELLFIX',
     year: '2026',
@@ -224,9 +209,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Tailwind CSS', 'Motion', 'RTL', 'SEO'],
     technologies: ['Next.js', 'Vercel'],
-    color: 'brand-blue',
-    pattern: 'lines',
-    accentColor: 'brand-green',
     stats: {},
     client: 'מזון ייעוץ מס',
     year: '2026',
@@ -261,9 +243,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Vercel', 'Tailwind CSS', 'Framer Motion'],
     technologies: ['Vercel', 'Next.js'],
-    color: 'brand-blue',
-    pattern: 'circles',
-    accentColor: 'brand-orange',
     stats: {
       views: '50K+/חודש',
       reservations: '+200%',
@@ -308,9 +287,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Tailwind CSS', 'Framer Motion', 'RTL'],
     technologies: ['Next.js', 'Vercel'],
-    color: 'brand-navy',
-    pattern: 'none',
-    accentColor: 'brand-orange',
     stats: {},
     client: 'PAZ Capital',
     year: '2026',
@@ -346,9 +322,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'PostgreSQL', 'WhatsApp', 'RTL'],
     technologies: ['Next.js', 'Neon', 'Drizzle'],
-    color: 'brand-navy',
-    pattern: 'lines',
-    accentColor: 'brand-orange',
     stats: {},
     client: 'El Caballero Academy',
     year: '2026',
@@ -383,9 +356,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'PostgreSQL', 'Tiptap', 'RTL', 'SEO'],
     technologies: ['Next.js', 'Neon', 'Drizzle'],
-    color: 'brand-navy',
-    pattern: 'dots',
-    accentColor: 'brand-green',
     stats: {},
     client: 'כמה נגמר?',
     year: '2026',
@@ -422,9 +392,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Supabase', 'Meshulam', 'RTL'],
     technologies: ['Next.js', 'Supabase', 'Vercel'],
-    color: 'brand-green',
-    pattern: 'circles',
-    accentColor: 'brand-blue',
     stats: {},
     client: 'פעילים+',
     year: '2026',
@@ -461,9 +428,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['React', 'Vite', 'RTL', 'SEO'],
     technologies: ['React', 'Vite', 'Vercel'],
-    color: 'brand-green',
-    pattern: 'waves',
-    accentColor: 'brand-blue',
     stats: {},
     client: 'המרכז לשיפור התנועה',
     year: '2026',
@@ -499,9 +463,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'RTL', 'SEO'],
     technologies: ['Next.js', 'Vercel'],
-    color: 'brand-orange',
-    pattern: 'circles',
-    accentColor: 'brand-green',
     stats: {},
     client: 'איתי זיו, דיקור יפני',
     year: '2026',
@@ -536,9 +497,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Framer Motion', 'Resend', 'RTL'],
     technologies: ['Next.js', 'Vercel'],
-    color: 'brand-green',
-    pattern: 'lines',
-    accentColor: 'brand-navy',
     stats: {},
     client: 'ירין מנוח',
     year: '2026',
@@ -573,9 +531,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Tailwind CSS', 'Framer Motion', 'RTL'],
     technologies: ['Next.js', 'Vercel'],
-    color: 'brand-blue',
-    pattern: 'waves',
-    accentColor: 'brand-orange',
     stats: {},
     client: 'מסעדת ג׳קו',
     year: '2025',
@@ -610,9 +565,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'E-commerce', 'TypeScript', 'Neon', 'PostgreSQL'],
     technologies: ['Next.js', 'Neon', 'Tailwind'],
-    color: 'brand-blue',
-    pattern: 'circles',
-    accentColor: 'brand-orange',
     stats: {
       products: '9+',
       bundles: '3',
@@ -658,9 +610,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Google API', 'Python', 'CRM', 'PostgreSQL'],
     technologies: ['Next.js', 'GoogleAPI', 'Python'],
-    color: 'brand-navy',
-    pattern: 'lines',
-    accentColor: 'brand-green',
     stats: {
       students: '500+',
       conversion: '35%',
@@ -703,9 +652,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Tailwind CSS', 'RTL', 'SEO', 'WhatsApp'],
     technologies: ['Next.js', 'Vercel', 'Tailwind'],
-    color: 'brand-green',
-    pattern: 'dots',
-    accentColor: 'brand-blue',
     stats: {
       properties: '150+',
       leads: '+180%',
@@ -751,9 +697,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Vercel', 'Lead Generation', 'Analytics'],
     technologies: ['Next.js', 'Vercel'],
-    color: 'brand-blue',
-    pattern: 'waves',
-    accentColor: 'brand-orange',
     stats: {
       leads: '200+/חודש',
       conversion: '15%',
@@ -798,9 +741,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'E-commerce', 'Multilingual', 'Video', 'Crowdfunding'],
     technologies: ['Next.js', 'Tailwind', 'Headstart'],
-    color: 'brand-orange',
-    pattern: 'none',
-    accentColor: 'brand-green',
     stats: {
       sales: '500+',
       students: '120+',
@@ -845,9 +785,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'PostgreSQL', 'WhatsApp', 'Docker', 'RTL'],
     technologies: ['Next.js', 'PostgreSQL', 'WAHA'],
-    color: 'brand-navy',
-    pattern: 'lines',
-    accentColor: 'brand-green',
     stats: {
       reminders: 'אוטומטי',
       cancellations: 'חכם',
@@ -892,9 +829,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['Next.js', 'Supabase', 'PostgreSQL', 'PWA', 'RTL'],
     technologies: ['Next.js', 'Supabase', 'Tailwind'],
-    color: 'brand-orange',
-    pattern: 'waves',
-    accentColor: 'brand-blue',
     stats: {
       clients: '200+',
       properties: '500+',
@@ -939,9 +873,6 @@ export const portfolioData: PortfolioItem[] = [
     },
     tags: ['React', 'Node.js', 'Supabase', 'PostgreSQL'],
     technologies: ['React', 'Node.js', 'Supabase'],
-    color: 'brand-orange',
-    pattern: 'dots',
-    accentColor: 'brand-blue',
     stats: {
       efficiency: '+40%',
       orders: '1000+/חודש',
@@ -982,12 +913,6 @@ export const getAllPortfolioSorted = (): PortfolioItem[] => {
 }
 
 // Get projects by category
-export const getPortfolioByCategory = (category: string): PortfolioItem[] => {
-  if (category === 'all') return portfolioData
-  return portfolioData.filter((p) => p.category === category)
-}
-
-// Get projects by IDs (for service pages)
 export const getPortfolioByIds = (ids: string[]): PortfolioItem[] => {
   return portfolioData.filter((p) => ids.includes(p.id.toString()))
 }
@@ -996,5 +921,3 @@ export const getPortfolioByIds = (ids: string[]): PortfolioItem[] => {
 export const getPortfolioBySlug = (slug: string): PortfolioItem | undefined => {
   return portfolioData.find((p) => p.slug === slug)
 }
-
-export default portfolioData

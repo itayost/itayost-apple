@@ -232,7 +232,7 @@ describe('content snippet invariants', () => {
 })
 
 // Figures retired in November 2026 because no current primary source backs
-// them (src/data/statistics.ts holds the replacements). The list names the
+// them (seo-strategy/statistics-bank.json holds the replacements). The list names the
 // claim or the source it leaned on, so a copy-paste from an old draft fails here.
 const RETIRED_CLAIMS: { label: string; pattern: RegExp }[] = [
   { label: 'Nucleus 2014 $8.71 CRM ROI', pattern: /8\.71/ },

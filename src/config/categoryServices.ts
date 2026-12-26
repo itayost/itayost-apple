@@ -2,7 +2,7 @@
 // (inline, sidebar) that derives a service page from a post's category.
 // serviceId must be a real /services/[slug] route.
 
-export interface CategoryService {
+interface CategoryService {
   serviceId: string
   serviceName: string
   ctaMessage: string
@@ -81,7 +81,7 @@ export const categoryServiceMap: Record<string, CategoryService> = {
   },
 }
 
-export const defaultCategoryService: CategoryService = {
+const defaultCategoryService: CategoryService = {
   serviceId: 'web-development',
   serviceName: 'פתרונות דיגיטליים',
   ctaMessage: 'רוצים שנעזור לכם להצליח?',

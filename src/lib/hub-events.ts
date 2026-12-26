@@ -12,7 +12,7 @@ const eventSchema = z
   .object({ kind: z.enum(['landing', 'whatsapp']), source: tag, medium: tag, campaign: tag, content: tag })
   .refine((e) => e.kind !== 'landing' || e.source !== undefined)
 
-export type HubConfig = { url: string; secret: string }
+type HubConfig = { url: string; secret: string }
 type Fetcher = (url: string, init: RequestInit) => Promise<Response>
 
 export const hubConfig = (): HubConfig => ({ url: process.env.HUB_EVENTS_URL ?? '', secret: process.env.HUB_EVENTS_SECRET ?? '' })

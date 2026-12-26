@@ -3,7 +3,7 @@
 import { useMemo } from 'react'
 import { useActiveSection } from '@/hooks/useActiveSection'
 
-export interface SectionTab {
+interface SectionTab {
   id: string
   label: string
   count?: number

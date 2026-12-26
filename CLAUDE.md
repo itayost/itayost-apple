@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Next.js 14 (App Router) portfolio/business website with Apple-inspired design, Hebrew RTL support, and advanced animations. Built with TypeScript, Tailwind CSS, Framer Motion, and GSAP.
+This is a Next.js 15 (App Router) portfolio/business website with the Carbon Order Pad design, Hebrew RTL support, and Framer Motion animations. Built with TypeScript and Tailwind CSS.
 
 ## Development Commands
 
@@ -43,53 +43,37 @@ This separation keeps metadata configuration clean and allows for better code or
 ### Configuration-Driven Content
 
 All content is centralized in `/src/config/`:
-- `content.ts` - All Hebrew text content (14KB+ of structured content)
+- `content.ts` - Shared Hebrew copy; page-specific copy is in neighboring config files
 - `seo.ts` - SEO metadata, structured data (JSON-LD), Open Graph tags
-- `socialLinks.ts` - Social media links
-- `fonts.ts` - Font configurations
+- `src/app/fonts.ts` - Font configurations
 
-**When editing content**: Always update `src/config/content.ts` rather than hardcoding strings in components.
+**When editing content**: Update the relevant file in `src/config/` rather than hardcoding strings in components.
 
 ### Right-to-Left (RTL) Hebrew Architecture
 
 The entire site is RTL-first:
 - Root layout sets `dir="rtl"` and `lang="he"` on `<html>`
 - Tailwind configured with logical properties for RTL support
-- Heebo font loaded with Hebrew subset prioritized
+- Assistant, Karantina and Playpen Sans Hebrew are loaded with Hebrew subsets
 - All components use RTL-aware spacing and layout
 
 **Critical**: When adding UI components, test RTL layout. Use logical properties (`start`/`end`) instead of `left`/`right`.
 
 ### Animation System
 
-Dual animation system for Apple-style effects:
-
-1. **Framer Motion** - Component-level animations
-   - Used in buttons, cards, modal transitions
-   - Handles interactive animations and layout animations
-
-2. **GSAP** - Scroll-based animations
-   - Advanced scroll effects via `useAppleScrollEffects` hook
-   - Used in `ScrollAnimations/` components (AppleParallax, SmoothReveal, TextReveal, etc.)
-
-**Components in `/src/components/ScrollAnimations/`**:
-- `AppleParallax.tsx` - Parallax scrolling effects
-- `SmoothReveal.tsx` - Fade-in on scroll with direction control
-- `TextReveal.tsx` - Character-by-character text reveals
-- `StickyScale.tsx` - Scale effects on sticky elements
-- `AppleAnimations.tsx` - Composite animation patterns
-
-**Key Hook**: `useAppleScrollEffects` tracks scroll position, direction, and scrolling state for complex scroll-linked animations.
+Framer Motion handles interactive and scroll-linked animations. Follow the reduced-motion behavior already implemented in the pad and blog components. The shared intersection-based active-section hook is `useActiveSection`.
 
 ### Component Organization
 
 ```
 components/
-├── ScrollAnimations/   # GSAP scroll effects
+├── blog/              # Blog and guide article components
+├── case-study/        # Portfolio case-study views
+├── common/            # Analytics, consent, accessibility and shared utilities
+├── guides/            # Guide-specific components
 ├── layout/            # Navigation & Footer
-├── sections/          # Large page sections (reusable across pages)
-├── common/           # Shared utilities (WhatsAppButton, JsonLd, WebVitals)
-└── ui/              # Design system components (Button, Card, Input, etc.)
+├── pad/               # Carbon Order Pad components
+└── service-page/      # Shared service-page components
 ```
 
 ### SEO & Performance Optimization
@@ -115,35 +99,17 @@ components/
 
 ### Custom Hooks
 
-Located in `/src/hooks/`:
-- `useAppleScrollEffects.ts` - Scroll position, direction, and state tracking
-- `useIntersectionObserver.ts` - Viewport detection for lazy loading
-- `useParallax.ts` - Parallax offset calculations
-- `useScrollProgress.ts` - Scroll progress percentage
-- `usePerformance.ts` - Web Vitals monitoring
-- `useWindowSize.ts` - Responsive breakpoint detection
-
-These hooks power the animation system and performance monitoring throughout the site.
+`src/hooks/useActiveSection.ts` tracks the active heading for sticky indexes and section tabs.
 
 ## Key Technical Details
 
-### Heebo Font Configuration
+### Font Configuration
 
-The site uses Heebo font with Hebrew and Latin subsets. Font loading is optimized with:
-- `display: 'swap'` to prevent render blocking
-- Preloading for critical font files
-- Only necessary weights loaded (400, 500, 600, 700)
-- System font fallback chain
+`src/app/fonts.ts` self-hosts Assistant (body), Karantina (display), and Playpen Sans Hebrew (handwriting) with `next/font/google`.
 
-### Apple Color System
+### Carbon Order Pad Color System
 
-Tailwind extended with Apple design colors:
-- Primary: `apple-blue` (#0071E3)
-- Secondary: `apple-purple` (#BF5AF2)
-- Accents: `apple-pink`, `apple-green`, `apple-cyan`
-- Gray scale: `apple-gray-{50-900}` matching Apple's design system
-
-Use these color names in Tailwind classes for consistency with the design language.
+Use the `pad-*` color tokens in `tailwind.config.js`. Material primitives are defined in `src/app/globals.css`. See DESIGN.md for the current design.
 
 ### Analytics
 
@@ -211,16 +177,11 @@ To get these values:
 
 - Hebrew content: Edit `src/config/content.ts`
 - SEO metadata: Edit `src/config/seo.ts`
-- Social links: Edit `src/config/socialLinks.ts`
 - Portfolio items: Edit `src/data/portfolio.ts`
 
 ### Adding Animations
 
-For scroll animations, use existing ScrollAnimations components or create new ones following the pattern:
-1. Use `useAppleScrollEffects` hook for scroll state
-2. Implement with Framer Motion for smooth transitions
-3. Consider performance - use `will-change` and `transform` for GPU acceleration
-4. Test on mobile devices for performance
+Use Framer Motion for scroll-linked and component animations. Respect reduced motion and test mobile performance.
 
 ### RTL Development Notes
 

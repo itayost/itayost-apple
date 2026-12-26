@@ -31,52 +31,6 @@ export const seoConfig = {
       'דיגיטציה לעסקים',
       'רמת גן',
     ],
-    openGraph: {
-      type: 'website',
-      locale: 'he_IL',
-      url: 'https://www.itayost.com',
-      siteName: 'ITAYOST',
-      images: [
-        {
-          url: 'https://www.itayost.com/og-image.jpg',
-          width: 1200,
-          height: 630,
-          alt: 'ITAYOST - מערכות, אוטומציות ואתרים לעסקים',
-          type: 'image/jpeg',
-        },
-      ],
-    },
-    twitter: {
-      handle: '@itayost',
-      site: '@itayost',
-      cardType: 'summary_large_image',
-    },
-    additionalMetaTags: [
-      {
-        name: 'author',
-        content: 'ITAYOST',
-      },
-      {
-        name: 'robots',
-        content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
-      },
-      {
-        name: 'googlebot',
-        content: 'index, follow',
-      },
-      {
-        name: 'viewport',
-        content: 'width=device-width, initial-scale=1, maximum-scale=5',
-      },
-      {
-        property: 'og:locale:alternate',
-        content: 'en_US',
-      },
-      {
-        name: 'format-detection',
-        content: 'telephone=no',
-      },
-    ],
   },
 
   // Page-specific SEO
@@ -675,43 +629,6 @@ export const seoConfig = {
       ],
     },
   },
-
-  // Additional meta tags for security
-  securityHeaders: {
-    'Content-Security-Policy': [
-      "default-src 'self'",
-      // Scripts: Allow Google Analytics/Tag Manager and inline scripts (required for GA initialization)
-      // Note: 'unsafe-inline' for scripts should be replaced with nonces in production
-      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com",
-      // Styles: Allow inline styles (required for Tailwind/Framer Motion) and Google Fonts
-      "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-      // Fonts: Allow self and Google Fonts
-      "font-src 'self' https://fonts.gstatic.com",
-      // Images: Allow self, data URIs, and HTTPS images
-      "img-src 'self' data: https:",
-      // Connect: Allow API calls to self, Google Analytics, and CRM API
-      "connect-src 'self' https://www.google-analytics.com https://crm-system-alpha-eight.vercel.app",
-      // Frame: Prevent embedding (clickjacking protection)
-      "frame-ancestors 'none'",
-      // Base URI: Restrict base tag to same origin
-      "base-uri 'self'",
-      // Form actions: Only allow forms to submit to same origin
-      "form-action 'self'",
-      // Object: Block plugins (Flash, Java, etc.)
-      "object-src 'none'",
-      // Media: Allow self
-      "media-src 'self'",
-      // Upgrade insecure requests
-      "upgrade-insecure-requests"
-    ].join('; '),
-    'X-Frame-Options': 'DENY',
-    'X-Content-Type-Options': 'nosniff',
-    'X-XSS-Protection': '1; mode=block',
-    'Referrer-Policy': 'strict-origin-when-cross-origin',
-    'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=()',
-    'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload',
-  },
 }
 
-export type SEOConfig = typeof seoConfig
 export type PageSlug = keyof typeof seoConfig.pages
